@@ -1,0 +1,1921 @@
+{
+  "chapter": "02",
+  "title": "Forces and Moments",
+  "syllabus": "SEAB H2 Physics 9478",
+  "module1": {
+    "radarIntro": "**Chapter 02 is where physics becomes an equation you can solve about the real world:** every bridge, crane, ladder and spring in later chapters rests on the same two statements, *no resultant force* and *no resultant torque*. The outcomes are almost word-for-word those of the previous syllabus (9749); what changes is the emphasis on clear free-body diagrams, closed vector triangles and exact written reasoning.",
+    "examFocus": [
+      {
+        "paper": "Paper 1 (multiple choice)",
+        "focus": "spring combinations, the force at a support, the direction of a hinge force, and statements about couples or three-force equilibrium."
+      },
+      {
+        "paper": "Papers 2 and 3 (structured)",
+        "focus": "\"take moments about\", \"draw a closed vector triangle\", \"determine the magnitude **and direction** of the force exerted by the hinge\", \"state the two conditions for equilibrium\". Paper 2 **data-based questions** may give a table of force against extension or an equilibrium set-up with readings."
+      },
+      {
+        "paper": "Paper 4 (practical, with spreadsheet work)",
+        "focus": "plotting a linearised graph from equilibrium readings, gradient and intercept, and the uncertainty in a force or a distance."
+      }
+    ],
+    "markCodes": [
+      {
+        "code": "M1",
+        "name": "method mark",
+        "description": "a correct method, such as the right equation, a correct substitution or the right principle, even if a later slip spoils the final value."
+      },
+      {
+        "code": "A1",
+        "name": "accuracy mark",
+        "description": "the correct answer or value, with its unit; it is normally given only if the method mark that leads to it has been earned."
+      },
+      {
+        "code": "B1",
+        "name": "independent mark",
+        "description": "a correct statement, value, feature or reason that does not depend on any other mark."
+      },
+      {
+        "code": "C1",
+        "name": "compensation mark",
+        "description": "a correct intermediate value; it is included automatically when the final answer is correct, and it is the mark you keep if the final answer is wrong."
+      }
+    ],
+    "numbersConvention": "Unrounded intermediate values (at least 4 significant figures) are carried through every calculation; only the final answer is rounded, to 3 significant figures (2 significant figures where the data are given to 2). Constants are those on the 9478 data sheet, including $g = 9.81\\ \\mathrm{m\\,s^{-2}}$.",
+    "learningOutcomes": [
+      {
+        "id": "LO1",
+        "code": "2(a)",
+        "description": "describe the forces on mass, charge and current in gravitational, electric and magnetic fields, as appropriate",
+        "testedIn": [
+          "CYU 2.1",
+          "2.1 Q1, 2.1 Q2, M4.4"
+        ]
+      },
+      {
+        "id": "LO2",
+        "code": "2(b)",
+        "description": "show a qualitative understanding of normal contact forces, frictional forces and viscous forces including air resistance (no treatment of the coefficients of friction and viscosity is required)",
+        "testedIn": [
+          "CYU 2.2",
+          "2.1 Q1, 2.1 Q2, 2.2 Q1, 2.8 Q1, M4.4"
+        ]
+      },
+      {
+        "id": "LO3",
+        "code": "2(c)",
+        "description": "recall and apply Hooke's law ($F = kx$, where $k$ is the force constant) to new situations or to solve related problems",
+        "testedIn": [
+          "CYU 2.3",
+          "2.3 Q1, 2.3 Q2, 2.3 Q3, M4.1, M4.4"
+        ]
+      },
+      {
+        "id": "LO4",
+        "code": "2(d)",
+        "description": "define and apply the moment of a force and the torque of a couple",
+        "testedIn": [
+          "CYU 2.4",
+          "2.4 Q1, 2.4 Q2, M4.4"
+        ]
+      },
+      {
+        "id": "LO5",
+        "code": "2(e)",
+        "description": "show an understanding that a couple is a pair of forces which tends to produce rotation only",
+        "testedIn": [
+          "CYU 2.5",
+          "2.4 Q2"
+        ]
+      },
+      {
+        "id": "LO6",
+        "code": "2(f)",
+        "description": "show an understanding that the weight of a body may be taken as acting at a single point known as its centre of gravity",
+        "testedIn": [
+          "CYU 2.6",
+          "2.4 Q2, 2.5 Q1, 2.7 Q1, M4.4"
+        ]
+      },
+      {
+        "id": "LO7",
+        "code": "2(g)",
+        "description": "apply the principle of moments to new situations or to solve related problems",
+        "testedIn": [
+          "CYU 2.7",
+          "2.5 Q1, 2.5 Q2, 2.7 Q1, 2.7 Q2, 2.8 Q1, M4.2, M4.4"
+        ]
+      },
+      {
+        "id": "LO8",
+        "code": "2(h)",
+        "description": "show an understanding that, when there is no resultant force and no resultant torque, a system is in equilibrium",
+        "testedIn": [
+          "CYU 2.8",
+          "2.5 Q2, 2.6 Q1, 2.6 Q2, 2.7 Q1, 2.7 Q2, 2.8 Q1, M4.3, M4.4"
+        ]
+      },
+      {
+        "id": "LO9",
+        "code": "2(i)",
+        "description": "use free-body diagrams and vector triangles to represent forces on bodies that are in rotational and translational equilibrium",
+        "testedIn": [
+          "CYU 2.9",
+          "2.1 Q1, 2.2 Q1, 2.6 Q1, 2.6 Q2, 2.7 Q1, 2.8 Q1, M4.3, M4.4"
+        ]
+      }
+    ],
+    "mustMaster": [
+      {
+        "item": "Weight $W = mg$, electric force on a charge, magnetic force on a current or moving charge (direction and cause only)",
+        "verdict": "Must master",
+        "meaning": "Name the field, the property it acts on, and the direction of the force."
+      },
+      {
+        "item": "Normal contact force, friction, tension, air resistance and other viscous drag (qualitative)",
+        "verdict": "Must master",
+        "meaning": "Direction, cause, and how each changes: friction adjusts up to a maximum; drag grows with speed."
+      },
+      {
+        "item": "Upthrust (as the result of greater pressure on the lower surface of a submerged object)",
+        "verdict": "Know the idea",
+        "meaning": "Explain it in words. You are not asked to calculate it."
+      },
+      {
+        "item": "Quantitative upthrust, Archimedes' principle sums, floating-equilibrium calculations",
+        "verdict": "Safely ignore",
+        "meaning": "Not examined at 9478: upthrust is treated qualitatively."
+      },
+      {
+        "item": "Hydrostatic pressure $p = \\rho g h$",
+        "verdict": "Safely ignore",
+        "meaning": "Not a 9478 outcome. Only $p = F/A$ appears on the data sheet."
+      },
+      {
+        "item": "Coefficients of friction ($F \\le \\mu N$) and coefficients of viscosity, Stokes' law",
+        "verdict": "Safely ignore",
+        "meaning": "The outcome explicitly excludes them. Treat friction as an unknown force found from equilibrium."
+      },
+      {
+        "item": "Hooke's law $F = kx$, force constant, limit of proportionality, $F$–$x$ graphs",
+        "verdict": "Must master",
+        "meaning": "The gradient of the straight part is $k$. Check that a force is below the limit before using $F = kx$."
+      },
+      {
+        "item": "Springs in series and in parallel",
+        "verdict": "Must master",
+        "meaning": "A standard application of Hooke's law: series $\\frac{1}{k} = \\frac{1}{k_1}+\\frac{1}{k_2}$, parallel $k = k_1+k_2$."
+      },
+      {
+        "item": "Elastic potential energy $\\frac{1}{2}kx^{2}$",
+        "verdict": "Later chapter",
+        "meaning": "Used in Chapter 04. Not needed here."
+      },
+      {
+        "item": "Moment of a force, torque of a couple, principle of moments",
+        "verdict": "Must master",
+        "meaning": "Always use the **perpendicular** distance from the pivot to the line of action."
+      },
+      {
+        "item": "Centre of gravity (and the idea of a composite body)",
+        "verdict": "Must master",
+        "meaning": "Locate it by symmetry, by suspension, or by taking moments of the parts."
+      },
+      {
+        "item": "Closed vector triangle for three coplanar forces; resolving along two perpendicular directions",
+        "verdict": "Must master",
+        "meaning": "Either method is accepted; choose the quicker one."
+      },
+      {
+        "item": "Three forces in equilibrium have lines of action through one point",
+        "verdict": "Must master",
+        "meaning": "A powerful shortcut for the direction of a hinge force."
+      },
+      {
+        "item": "Cross products $\\vec{\\tau} = \\vec{r}\\times\\vec{F}$, moment of inertia, angular acceleration",
+        "verdict": "Safely ignore",
+        "meaning": "Rotational dynamics is not in 9478. Only **statics**: nothing is accelerating."
+      },
+      {
+        "item": "Three-dimensional equilibrium, non-coplanar forces",
+        "verdict": "Safely ignore",
+        "meaning": "Only coplanar forces."
+      },
+      {
+        "item": "Stability, centre of mass vs centre of gravity distinction in a non-uniform field",
+        "verdict": "Safely ignore",
+        "meaning": "Weight acts at the centre of gravity; in a uniform field this is the centre of mass."
+      }
+    ],
+    "formulaSplitNote": "The 9478 Data and Formulae sheet gives **very little** for this chapter: only $p = F/A$ and the value of $g$. The moment, the couple, Hooke's law and both equilibrium conditions must all be memorised.",
+    "formulaSplit": [
+      {
+        "formula": "$g = 9.81\\ \\mathrm{m\\,s^{-2}}$",
+        "status": "Given",
+        "notes": "Used with $W = mg$."
+      },
+      {
+        "formula": "$p = F/A$",
+        "status": "Given",
+        "notes": "Pressure; not a force-balance equation."
+      },
+      {
+        "formula": "$W = mg$",
+        "status": "Must memorise",
+        "notes": "Weight of a body of mass $m$ in a gravitational field of strength $g$."
+      },
+      {
+        "formula": "$F = kx$",
+        "status": "Must memorise",
+        "notes": "$x$ is the **extension** (or compression), not the total length."
+      },
+      {
+        "formula": "Series: $\\dfrac{1}{k} = \\dfrac{1}{k_1}+\\dfrac{1}{k_2}$; parallel: $k = k_1 + k_2$",
+        "status": "Must memorise",
+        "notes": "Derive from $F = kx$ if in doubt."
+      },
+      {
+        "formula": "Moment of a force $= F \\times d_\\perp$",
+        "status": "Must memorise",
+        "notes": "$d_\\perp$ is the perpendicular distance from the pivot to the line of action; unit N m."
+      },
+      {
+        "formula": "Torque of a couple $= F \\times d$",
+        "status": "Must memorise",
+        "notes": "$d$ is the perpendicular distance **between** the two forces."
+      },
+      {
+        "formula": "Principle of moments",
+        "status": "Must memorise",
+        "notes": "Sum of clockwise moments $=$ sum of anticlockwise moments about **any** point."
+      },
+      {
+        "formula": "Translational equilibrium: $\\sum\\vec{F} = 0$",
+        "status": "Must memorise",
+        "notes": "Equivalent to a closed vector polygon, or $\\sum F_x = \\sum F_y = 0$."
+      },
+      {
+        "formula": "Rotational equilibrium: $\\sum\\tau = 0$",
+        "status": "Must memorise",
+        "notes": "Choose the pivot where most unknown forces act, so they drop out."
+      },
+      {
+        "formula": "Components: $F\\cos\\theta$ and $F\\sin\\theta$",
+        "status": "Must memorise",
+        "notes": "Check which angle you are given before choosing sine or cosine."
+      }
+    ],
+    "definitions": [
+      {
+        "id": "def-1",
+        "term": "Force",
+        "modelAnswer": "A force is the **rate of change of momentum** of an object that is free to move. It is a **vector**: its direction is the direction of the **change in momentum**.",
+        "lines": 2
+      },
+      {
+        "id": "def-2",
+        "term": "Weight",
+        "modelAnswer": "The weight of a body is the **gravitational force** exerted on it by the **Earth** (or other massive body), $W = mg$. It acts **vertically downwards**, through the **centre of gravity**.",
+        "lines": 2
+      },
+      {
+        "id": "def-3",
+        "term": "Normal contact force",
+        "modelAnswer": "A normal contact force is the **component of the contact force perpendicular to the surface** of contact. It **pushes** the bodies apart and arises from **electromagnetic repulsion** between the atoms at the surface.",
+        "lines": 3
+      },
+      {
+        "id": "def-4",
+        "term": "Frictional force",
+        "modelAnswer": "A frictional force is the **component of the contact force parallel to the surface** of contact. It **opposes** the (tendency for) **relative motion** between the surfaces.",
+        "lines": 2
+      },
+      {
+        "id": "def-5",
+        "term": "Viscous force (drag)",
+        "modelAnswer": "A viscous force, including **air resistance**, is the force that a **fluid** exerts on a body **moving through it**. It acts **opposite to the velocity** of the body and **increases with speed**.",
+        "lines": 3
+      },
+      {
+        "id": "def-6",
+        "term": "Buoyant force (upthrust)",
+        "modelAnswer": "The buoyant force (upthrust) is the **upward force** exerted by a **fluid** on a **body immersed in it**. It arises because the **pressure on the lower surface** is **greater** than the pressure on the upper surface.",
+        "lines": 3
+      },
+      {
+        "id": "def-7",
+        "term": "Hooke's law",
+        "modelAnswer": "Hooke's law states that the **extension** of a spring (or wire) is **directly proportional** to the **applied force**, **provided the limit of proportionality is not exceeded**: $F = kx$.",
+        "lines": 3
+      },
+      {
+        "id": "def-8",
+        "term": "Force constant of a spring",
+        "modelAnswer": "The force constant $k$ is the **force per unit extension**, $k = F/x$. It is the **gradient** of the straight part of the force–extension graph; unit $\\mathrm{N\\,m^{-1}}$.",
+        "lines": 3
+      },
+      {
+        "id": "def-9",
+        "term": "Limit of proportionality",
+        "modelAnswer": "The limit of proportionality is the **point beyond which extension is no longer directly proportional to force**; on the $F$–$x$ graph the line stops being straight.",
+        "lines": 2
+      },
+      {
+        "id": "def-10",
+        "term": "Moment of a force",
+        "modelAnswer": "The moment of a force about a point is the **product of the force** and the **perpendicular distance** from the point to the **line of action** of the force.",
+        "lines": 2
+      },
+      {
+        "id": "def-11",
+        "term": "Couple",
+        "modelAnswer": "A couple is a **pair of forces** that are **equal in magnitude**, **opposite in direction** and **not along the same line**. It produces **rotation only** (no resultant force).",
+        "lines": 3
+      },
+      {
+        "id": "def-12",
+        "term": "Torque of a couple",
+        "modelAnswer": "The torque of a couple is the **product of one of the forces** and the **perpendicular distance between the lines of action** of the two forces.",
+        "lines": 2
+      },
+      {
+        "id": "def-13",
+        "term": "Centre of gravity",
+        "modelAnswer": "The centre of gravity of a body is the **single point** through which the **entire weight** of the body may be considered to act.",
+        "lines": 2
+      },
+      {
+        "id": "def-14",
+        "term": "Principle of moments",
+        "modelAnswer": "For a body in equilibrium, the **sum of the clockwise moments** about any point **equals** the **sum of the anticlockwise moments** about the same point.",
+        "lines": 2
+      },
+      {
+        "id": "def-15",
+        "term": "Conditions for equilibrium",
+        "modelAnswer": "A body is in equilibrium when there is **no resultant force** on it (**translational equilibrium**) and **no resultant torque** about any point (**rotational equilibrium**).",
+        "lines": 3
+      },
+      {
+        "id": "def-16",
+        "term": "Newton's third law",
+        "modelAnswer": "If body A exerts a force on body B, then body B exerts a force on body A that is **equal in magnitude**, **opposite in direction** and of the **same type**. The two forces act on **different bodies**.",
+        "lines": 3
+      },
+      {
+        "id": "def-17",
+        "term": "Free-body diagram",
+        "modelAnswer": "A free-body diagram shows **one body only**, isolated from its surroundings, with **every force acting on it** drawn as an arrow from the point of application, with its direction and a label; it shows **no forces that the body exerts** on other bodies.",
+        "lines": 4
+      }
+    ]
+  },
+  "module2": [
+    {
+      "id": "2.1",
+      "lo": "LO1",
+      "title": "Forces on mass, charge and current",
+      "content": "A **force** is a push or a pull that one body exerts on another. More precisely, a force is the **rate of change of momentum** of a body that is free to move, and its direction is the direction of that change. Forces are vectors, measured in newtons (N).\n\nAll the forces of everyday life come from just four fundamental interactions:\n\n| Interaction | Acts on | Range |\n|------|------|----|\n| Gravitational | all masses (the weakest) | infinite |\n| Electromagnetic | electric charges (and so all contact forces) | infinite |\n| Strong nuclear | protons and neutrons, holding the nucleus together | about $10^{-15}\\ \\mathrm{m}$ |\n| Weak nuclear | causes beta decay | about $10^{-17}\\ \\mathrm{m}$ |\n\n**Forces in a field.** A **field** is a region where a body experiences a force **without touching** anything. What matters is *which property* of the body the field acts on:\n\n- **Gravitational field** acts on **mass**. Every mass is attracted towards every other mass. The force from the Earth on a body is its **weight**, $W = mg$, directed towards the centre of the Earth (vertically downwards).\n- **Electric field** acts on **charge**. A positive charge is pushed in the **direction** of the field and a negative charge **against** it. It acts on stationary and moving charges.\n- **Magnetic field** acts on a **moving charge** or a **current-carrying conductor**, and on magnets. The force is **perpendicular** to both the field and the current. A stationary charge feels no magnetic force.\n\n::: {.diagram id=\"ch02-fields\" width=\"88%\" caption=\"Forces on a mass, a charge and a current in gravitational, electric and magnetic fields\"}\nTEACHING DIAGRAM, three panels side by side (each about 48 mm wide x 42 mm tall).\nPanel 1 \"gravitational field\": a small solid block (labelled m) with a downward navy arrow labelled W = mg from its centre; small down-arrows (field lines) in slate to the side.\nPanel 2 \"electric field\": two horizontal parallel plates, top plate marked + , bottom plate marked - ; uniform field lines pointing DOWN (slate); a positive charge +q between them with a navy arrow F pointing down (same direction as field); and a negative charge -q with arrow pointing UP.\nPanel 3 \"magnetic field\": field B into the page drawn with crosses (x) in a region; a vertical wire segment carrying current I upwards (arrow) with navy force arrow F pointing to the RIGHT (perpendicular to both). Label \"B into page\".\nSub-labels under panels as above. No values.\n:::\n\n**Conservative and non-conservative forces.** A force is **conservative** if the work it does between two points is **independent of the path** taken; gravity is the standard example. It is **non-conservative** if the work depends on the path; friction is the standard example.\n\n::: {.note title=\"Worked example 2.1\"}\nA student has a mass of 58.0 kg. Her weight is $W = mg = 58.0 \\times 9.81 = 569\\ \\mathrm{N}$, directed towards the centre of the Earth. **Her mass is the same on the Moon; her weight is not**, because $g$ is different there.\n:::\n\n::: trap\nUsing \"weight\" and \"mass\" as if they were the same. Mass (kg) is a scalar property of the body; weight (N) is a **force** on it that depends on the field strength.\n:::",
+      "cyu": {
+        "title": "Check Your Understanding 2.1 — LO1",
+        "parts": [
+          {
+            "label": "(a)",
+            "marks": 3,
+            "prompt": "State, for each field, the property of a body on which the field exerts a force: (i) a gravitational field, (ii) an electric field, (iii) a magnetic field.",
+            "solution": "- (i) gravitational field: the **mass** of the body. [B1]\n- (ii) electric field: the **charge** of the body (a positive charge feels a force in the direction of the field). [B1]\n- (iii) magnetic field: a **moving charge** or a **current** in a conductor (a stationary charge feels no magnetic force). [B1]",
+            "finalAnswer": "(i) mass; (ii) charge; (iii) moving charge or current"
+          },
+          {
+            "label": "(b)",
+            "marks": 1,
+            "prompt": "Calculate the weight of a person of mass 65.0 kg.",
+            "solution": "$$W = mg = 65.0 \\times 9.81 = 638\\ \\mathrm{N}$$\n\n$W = 638\\ \\mathrm{N}$ (about 638 N, downwards). [B1]",
+            "finalAnswer": "$638\\ \\mathrm{N}$"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2.2",
+      "lo": "LO2",
+      "title": "Contact forces, drag and Newton's third law",
+      "content": "A **contact force** acts between two surfaces that touch. At the atomic level it is electromagnetic. It is convenient to split the contact force on a body into two components:\n\n- the **normal contact force** $N$: **perpendicular** to the surface, always a **push** (a surface cannot pull);\n- the **frictional force** $f$: **parallel** to the surface, **opposing** the sliding (or the tendency to slide). When the body is at rest, friction takes whatever value is needed to prevent motion (up to a maximum). You do **not** need the coefficient of friction.\n\n**Tension** $T$ is the pull of a stretched string, rope or spring on whatever it is attached to; it acts **along** the string, away from the body.\n\n**Viscous forces and air resistance (drag).** A body moving through a fluid (a liquid or a gas) experiences a force **opposite to its velocity**. Drag is zero at rest and **increases with speed**. For a body falling from rest, the weight is constant while the drag grows until the two balance: the resultant force is then zero and the body falls at its **terminal speed**.\n\n**Buoyant force (upthrust)** is the upward force a fluid exerts on a body immersed in it. It exists because the fluid pressure on the **lower** surface is greater than on the upper surface (pressure increases with depth). You only need this *idea*, not a calculation.\n\n::: {.diagram id=\"ch02-contact\" width=\"86%\" caption=\"Forces on a pulled block on a rough surface, and on a sphere falling through a liquid\"}\nTEACHING DIAGRAM, two panels side by side (each about 70 mm x 45 mm).\nLeft panel \"block pulled at constant speed\": a rectangular block (about 22 x 14 mm, light fill) on a horizontal surface drawn as a thick line with hatching below. Arrows from the block's centre: W downwards (labelled W), N upwards (labelled N, equal length to W), P to the right (labelled P), f to the left (labelled f, equal length to P). Sub-label \"block on a rough surface\".\nRight panel \"sphere falling through oil\": a tall rectangular container outline with liquid level line; a circle (about 10 mm diameter) inside; arrows from its centre: W downwards (longest), U upwards (short, labelled U), D upwards (labelled D, medium); sub-label \"sphere falling in a liquid\".\nNo values.\n:::\n\n**Newton's third law.** If A exerts a force on B, then B exerts on A a force that is **equal in magnitude, opposite in direction and of the same type**. The two forces of a pair:\n\n1. act on **different bodies** (so they can **never** cancel in one free-body diagram);\n2. are always the **same kind** of force (both gravitational, both normal contact, ...).\n\nThis is why $N$ and $W$ on a book at rest on a table are **not** a third-law pair: they both act on the book, and they are different kinds of force. The other force in the pair with the book's weight is the book's pull **on the Earth**; the other force in the pair with $N$ is the force of the book **on the table**.\n\n::: trap\nSaying \"the weight and the normal force are equal and opposite, so they are a third-law pair\". They are equal and opposite because the book is in **equilibrium**, which is a different statement.\n:::",
+      "cyu": {
+        "title": "Check Your Understanding 2.2 — LO2",
+        "parts": [
+          {
+            "label": "(a)",
+            "marks": 2,
+            "prompt": "A crate is pushed across a rough floor at constant speed. State the direction of the frictional force on the crate, and name the force that balances it.",
+            "solution": "Friction acts **parallel to the floor, opposite to the motion** (backwards). [B1]\n\nIt is balanced by the **horizontal push** (applied force) on the crate, since the resultant force is zero at constant speed. [B1]",
+            "finalAnswer": "Friction: backwards, opposite to the motion; balanced by the horizontal push"
+          },
+          {
+            "label": "(b)",
+            "marks": 2,
+            "prompt": "A parachutist falls from rest. Explain, in terms of the forces on the parachutist, why the speed eventually becomes constant.",
+            "solution": "Air resistance **increases with speed**, while the weight stays constant. [B1]\n\nAt the **terminal speed** the air resistance **equals** the weight, so there is **no resultant force** and the speed no longer changes. [B1]",
+            "finalAnswer": "Drag grows with speed until it equals the weight; no resultant force, so terminal speed"
+          },
+          {
+            "label": "(c)",
+            "marks": 2,
+            "prompt": "A ball hangs at rest from a string. State the other force in the Newton's third law pair (action-reaction pair) for the tension in the string acting on the ball, and say whether the tension and the weight of the ball form a third-law pair.",
+            "solution": "The other force in the pair with the tension on the ball is the **pull of the ball on the string** (a tension force, acting on the string). [B1]\n\nThey are **not** a third-law pair: both act on the **ball** and they are **different types** of force (tension and gravitational). They are equal and opposite only because the ball is in equilibrium. [B1]",
+            "finalAnswer": "Pull of the ball on the string; not a pair (same body, different types)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2.3",
+      "lo": "LO3",
+      "title": "Hooke's law and springs",
+      "content": "For a spring (or wire) loaded within its elastic range, the **extension is directly proportional to the applied force**:\n\n$$F = kx$$\n\nwhere $x$ is the **extension** (the change from the natural length, in metres) and $k$ is the **force constant** (spring constant), the force per unit extension, in $\\mathrm{N\\,m^{-1}}$. A stiff spring has a large $k$.\n\nOn a graph of force $F$ against extension $x$, the straight part passes through the origin and its **gradient is $k$**. Beyond the **limit of proportionality** the graph curves: the spring still works, but $F = kx$ no longer applies.\n\n::: {.diagram id=\"ch02-hooke\" width=\"58%\" caption=\"Force against extension for a spring, showing the limit of proportionality\"}\nTEACHING DIAGRAM. A graph about 85 mm wide x 55 mm tall, no numbers on the axes. x axis \"extension x\", y axis \"force F\". A straight line from the origin rising to a marked point P, then continuing as a curve that bends towards the x axis (gradient decreasing). Point P marked with a dot and labelled \"limit of proportionality\" with a leader line. A small gradient triangle on the straight part labelled \"gradient = k\".\n:::\n\n**Springs in combination.**\n\n- **Series** (end to end): the **same force** (tension) acts in each spring and the **extensions add**. $\\dfrac{F}{k} = \\dfrac{F}{k_1} + \\dfrac{F}{k_2}$, so\n$$\\frac{1}{k} = \\frac{1}{k_1} + \\frac{1}{k_2}$$\n- **Parallel** (side by side, equal extensions): the **extension is the same** and the **forces add**: $F = k_1x + k_2x$, so\n$$k = k_1 + k_2$$\n\n::: {.note title=\"Worked example 2.3\"}\nA spring of force constant $120\\ \\mathrm{N\\,m^{-1}}$ supports a load of weight 3.0 N. The extension is $x = F/k = 3.0/120 = 0.025\\ \\mathrm{m} = 2.5\\ \\mathrm{cm}$.\n\nTwo such springs in series have $k = 60\\ \\mathrm{N\\,m^{-1}}$ (extension 5.0 cm for the same load); in parallel $k = 240\\ \\mathrm{N\\,m^{-1}}$ (extension 1.25 cm).\n:::\n\n::: trap\nUsing the **total length** of the spring in $F = kx$ instead of the **extension**; or applying $F = kx$ to a load beyond the limit of proportionality.\n:::",
+      "cyu": {
+        "title": "Check Your Understanding 2.3 — LO3",
+        "parts": [
+          {
+            "label": "(a)",
+            "marks": 2,
+            "prompt": "A spring has force constant $120\\ \\mathrm{N\\,m^{-1}}$. Calculate the extension produced by a force of 4.5 N, in cm.",
+            "solution": "$$x = \\frac{F}{k} = \\frac{4.5}{120} = 0.0375\\ \\mathrm{m}$$ [M1]\n\n$x = 3.75\\ \\mathrm{cm} \\approx 3.8\\ \\mathrm{cm}$ [A1]",
+            "finalAnswer": "$3.8\\ \\mathrm{cm}$"
+          },
+          {
+            "label": "(b)",
+            "marks": 1,
+            "prompt": "A spring extends by 24 mm when a force of 3.0 N is applied. Calculate its force constant.",
+            "solution": "$$k = \\frac{F}{x} = \\frac{3.0}{0.024} = 125\\ \\mathrm{N\\,m^{-1}} \\approx 1.3\\times10^{2}\\ \\mathrm{N\\,m^{-1}}$$ [A1]\n\nThe extension must be converted to metres first.",
+            "finalAnswer": "$1.3\\times10^{2}\\ \\mathrm{N\\,m^{-1}}$ ($125\\ \\mathrm{N\\,m^{-1}}$)"
+          },
+          {
+            "label": "(c)",
+            "marks": 2,
+            "prompt": "Two identical springs, each of force constant $80\\ \\mathrm{N\\,m^{-1}}$, are connected (i) in series and (ii) in parallel. State the force constant of each combination.",
+            "solution": "(i) Series: $\\dfrac{1}{k} = \\dfrac{1}{80}+\\dfrac{1}{80} = \\dfrac{1}{40}$, so $k = 40\\ \\mathrm{N\\,m^{-1}}$. [B1]\n\n(ii) Parallel: $k = 80 + 80 = 160\\ \\mathrm{N\\,m^{-1}}$. [B1]",
+            "finalAnswer": "(i) $40\\ \\mathrm{N\\,m^{-1}}$; (ii) $160\\ \\mathrm{N\\,m^{-1}}$"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2.4",
+      "lo": "LO4",
+      "title": "Moment of a force",
+      "content": "The **moment of a force** about a point is a measure of its turning effect:\n\n$$\\text{moment} = F \\times d_\\perp$$\n\nwhere $d_\\perp$ is the **perpendicular distance** from the pivot to the **line of action** of the force. The unit is the newton metre (N m); in base units $\\mathrm{kg\\,m^{2}\\,s^{-2}}$. By convention a moment is clockwise or anticlockwise.\n\nIf the force makes an angle $\\theta$ with the line from the pivot to its point of application (distance $r$), then $d_\\perp = r\\sin\\theta$, so the moment is $F\\,r\\sin\\theta$. A force whose line of action **passes through the pivot** has **zero moment** about it.\n\n::: {.diagram id=\"ch02-moment\" width=\"56%\" caption=\"The moment of a force is F multiplied by the perpendicular distance from the pivot to its line of action\"}\nTEACHING DIAGRAM. A spanner drawn as a long thin rounded rectangle, horizontal, length 70 mm; pivot (nut) at its left end marked with a circle and the letter P. A force arrow F applied at the right end, pointing up and to the right at about 60 degrees above the spanner axis, labelled F. The line of action extended backwards with a dashed slate line. A dashed perpendicular from P to that line, with a right-angle mark, labelled \"d\" (perpendicular distance). The angle between the spanner and F marked as θ with an arc. Distance r along the spanner labelled \"r\".\n:::\n\n::: {.note title=\"Worked example 2.4\"}\nA force of 30 N acts on a door handle 0.80 m from the hinge, at $90^\\circ$ to the door: moment $= 30\\times0.80 = 24\\ \\mathrm{N\\,m}$. The same force at $30^\\circ$ to the door has $d_\\perp = 0.80\\sin30^\\circ = 0.40\\ \\mathrm{m}$ and moment $12\\ \\mathrm{N\\,m}$.\n:::\n\n::: trap\nUsing the distance **along** the spanner instead of the **perpendicular** distance, when the force is not at $90^\\circ$ to it.\n:::",
+      "cyu": {
+        "title": "Check Your Understanding 2.4 — LO4",
+        "parts": [
+          {
+            "label": "(a)",
+            "marks": 2,
+            "prompt": "A force of 20.0 N acts on the end of a spanner of length 0.30 m, at $30^\\circ$ to the spanner. Calculate the moment of the force about the nut.",
+            "solution": "$$\\text{moment} = F\\,r\\sin\\theta = 20.0 \\times 0.30 \\times \\sin30^\\circ$$ [M1]\n\n$$= 3.0\\ \\mathrm{N\\,m}$$ [A1]",
+            "finalAnswer": "$3.0\\ \\mathrm{N\\,m}$"
+          },
+          {
+            "label": "(b)",
+            "marks": 1,
+            "prompt": "Express the unit N m in SI base units.",
+            "solution": "$\\mathrm{N\\,m} = (\\mathrm{kg\\,m\\,s^{-2}})\\,\\mathrm{m} = \\mathrm{kg\\,m^{2}\\,s^{-2}}$ [B1]",
+            "finalAnswer": "$\\mathrm{kg\\,m^{2}\\,s^{-2}}$"
+          },
+          {
+            "label": "(c)",
+            "marks": 1,
+            "prompt": "Explain why it is easier to close a door by pushing near the handle than near the hinge.",
+            "solution": "For the same force the **perpendicular distance from the hinge** is larger near the handle, so the **moment (turning effect) is larger**. [B1]",
+            "finalAnswer": "Larger perpendicular distance from the hinge gives a larger moment"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2.5",
+      "lo": "LO5",
+      "title": "Couples and torque",
+      "content": "A **couple** is a pair of forces that are **equal in magnitude**, **opposite in direction** and **not collinear** (their lines of action are parallel but separated). Because the forces are equal and opposite, the **resultant force is zero**, so a couple produces **rotation only**, with no tendency to move the body as a whole.\n\nThe **torque of a couple** is the product of **one** of the forces and the **perpendicular distance between the two lines of action**:\n\n$$\\text{torque} = F \\times d$$\n\nThe torque is the **same about every point**: unlike the moment of a single force, it does not depend on where the pivot is. A couple cannot be balanced by a single force; it can only be balanced by another couple of equal and opposite torque. Everyday couples: turning a tap, a steering wheel with both hands, a screwdriver.\n\n::: {.diagram id=\"ch02-couple\" width=\"46%\" caption=\"A couple: two equal and opposite forces with separated lines of action\"}\nTEACHING DIAGRAM. A circular wheel (about 40 mm diameter, outline only) with centre marked by a dot. Two equal navy arrows (each about 16 mm) drawn tangentially at diametrically opposite points on the rim: one at the top pointing right, one at the bottom pointing left, each labelled F. A dimension arrow between the two lines of action labelled d (vertical, on the left).\n:::\n\n::: {.note title=\"Worked example 2.5\"}\nEach hand pulls with 12 N on opposite sides of a steering wheel of diameter 0.36 m. The torque is $12 \\times 0.36 = 4.3\\ \\mathrm{N\\,m}$, and the resultant force on the wheel is zero.\n:::\n\n::: trap\nUsing the distance from one force to the pivot rather than the **separation of the two lines of action**; or saying a couple \"has a resultant force that is small\". It has **none**.\n:::",
+      "cyu": {
+        "title": "Check Your Understanding 2.5 — LO5",
+        "parts": [
+          {
+            "label": "(a)",
+            "marks": 1,
+            "prompt": "Define the torque of a couple.",
+            "solution": "The torque of a couple is the **product of one of the forces** and the **perpendicular distance between the lines of action** of the two forces. [B1]",
+            "finalAnswer": "One force x perpendicular distance between the two lines of action"
+          },
+          {
+            "label": "(b)",
+            "marks": 2,
+            "prompt": "Two forces, each of magnitude 8.0 N, form a couple. Their lines of action are 0.15 m apart. Calculate the torque of the couple.",
+            "solution": "$$\\text{torque} = F\\,d = 8.0 \\times 0.15$$ [M1]\n\n$$= 1.2\\ \\mathrm{N\\,m}$$ [A1]",
+            "finalAnswer": "$1.2\\ \\mathrm{N\\,m}$"
+          },
+          {
+            "label": "(c)",
+            "marks": 2,
+            "prompt": "Explain why a single force cannot balance a couple.",
+            "solution": "A couple has **zero resultant force** but a **non-zero torque**. [B1]\n\nA single force would give a **non-zero resultant force** (so the body is not in translational equilibrium); only a **second couple of equal and opposite torque** gives no resultant force and no resultant torque. [B1]",
+            "finalAnswer": "Couple has zero resultant force; a single force adds a resultant force. Only an opposite couple balances it"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2.6",
+      "lo": "LO6",
+      "title": "Centre of gravity",
+      "content": "A body is made of many particles, each with its own weight. The **centre of gravity** (c.g.) is the **single point through which the whole weight of the body may be considered to act**. Replacing all the little weights by one force $W$ at the c.g. gives the same turning effect about any point.\n\n- A **uniform symmetrical** body (a uniform rod, a rectangle, a disc) has its c.g. at its **geometric centre**.\n- A body **freely suspended** from a point comes to rest with its **c.g. vertically below the point of suspension** (otherwise the weight has a moment about the pivot). Suspending a flat object from two different points and drawing the vertical plumb lines locates the c.g. at their intersection.\n- For a **composite** body, take moments of the weights of the parts about a convenient point. For two parts of weights $W_1$ and $W_2$ with centres at distances $x_1$ and $x_2$ from the same point:\n$$x_{\\text{c.g.}} = \\frac{W_1x_1 + W_2x_2}{W_1 + W_2}$$\n\n::: {.diagram id=\"ch02-cg\" width=\"58%\" caption=\"Locating the centre of gravity of an irregular flat object by suspending it from two points\"}\nTEACHING DIAGRAM, two panels about 55 mm each. An irregular flat object (a pentagon-like lamina with distinct corners, light fill). Left panel: hung from a pin at the top-left corner, a dashed vertical plumb line from the pin down through the lamina. Right panel: the same lamina hung from a pin at the top-right corner, with another dashed vertical plumb line. A small cross (x) marks the intersection point of the two plumb lines, labelled \"c.g.\". Labels \"pin\" at each pin.\n:::\n\n::: {.note title=\"Worked example 2.6\"}\nMasses of 1.0 kg at $x = 0$ and 4.0 kg at $x = 0.50\\ \\mathrm{m}$ on a light rod: $x_{\\text{c.g.}} = \\dfrac{1.0(0) + 4.0(0.50)}{5.0} = 0.40\\ \\mathrm{m}$. (The $g$ cancels, so masses can be used.)\n:::\n\n::: trap\nAssuming the c.g. is at the **middle** of an object that is **not uniform**; or measuring from different reference points for different parts.\n:::",
+      "cyu": {
+        "title": "Check Your Understanding 2.6 — LO6",
+        "parts": [
+          {
+            "label": "(a)",
+            "marks": 1,
+            "prompt": "Define the centre of gravity of a body.",
+            "solution": "The centre of gravity is the **single point** through which the **entire weight** of the body may be considered to act. [B1]",
+            "finalAnswer": "The single point through which the entire weight may be considered to act"
+          },
+          {
+            "label": "(b)",
+            "marks": 2,
+            "prompt": "Light rod: masses of 2.0 kg at one end and 3.0 kg at the other end, 1.0 m apart. Calculate the distance of the centre of gravity from the 2.0 kg mass.",
+            "solution": "Take moments of the weights about the 2.0 kg end: $\\;x_{\\text{c.g.}}(5.0g) = (3.0g)(1.0)$ [M1]\n\n$$x_{\\text{c.g.}} = \\frac{3.0}{5.0} = 0.60\\ \\mathrm{m}$$ [A1]",
+            "finalAnswer": "$0.60\\ \\mathrm{m}$ from the 2.0 kg mass"
+          },
+          {
+            "label": "(c)",
+            "marks": 1,
+            "prompt": "Explain why a flat object freely suspended from a pin hangs with its centre of gravity vertically below the pin.",
+            "solution": "Otherwise the **weight** (acting at the c.g.) would have a **moment about the pin**, so the object would swing until that moment is zero, with the c.g. directly below the pin. [B1]",
+            "finalAnswer": "Otherwise the weight would have a moment about the pin"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2.7",
+      "lo": "LO7",
+      "title": "The principle of moments",
+      "content": "**Principle of moments:** for a body in equilibrium, the **sum of the clockwise moments** about any point **equals** the **sum of the anticlockwise moments** about the same point.\n\n**Method for every moments question**\n\n1. Draw the body and **all** the forces on it (weights at the c.g., supports, tensions).\n2. Choose a pivot point: pick the point where **most unknown forces act**, so their moments are zero.\n3. Write $\\sum(\\text{clockwise}) = \\sum(\\text{anticlockwise})$, using perpendicular distances (resolve a force first if it is inclined to the body).\n4. Solve for the unknown, then use $\\sum F = 0$ for the remaining forces.\n\n::: {.note title=\"Worked example 2.7\"}\nA light plank 3.0 m long rests on supports at its ends A and B. A load of 90 N sits 1.0 m from A. About A: $R_B \\times 3.0 = 90 \\times 1.0$, so $R_B = 30\\ \\mathrm{N}$. Vertical balance: $R_A + 30 = 90$, so $R_A = 60\\ \\mathrm{N}$.\n:::\n\n::: trap\nTaking moments about one point but using distances measured from another; and forgetting the weight of the beam itself (it acts at the **centre** of a uniform beam).\n:::",
+      "cyu": {
+        "title": "Check Your Understanding 2.7 — LO7",
+        "parts": [
+          {
+            "label": "(a)",
+            "marks": 1,
+            "prompt": "State the principle of moments.",
+            "solution": "For a body in equilibrium, the **sum of the clockwise moments** about any point **equals** the **sum of the anticlockwise moments** about that point. [B1]",
+            "finalAnswer": "Clockwise moments = anticlockwise moments about any point (in equilibrium)"
+          },
+          {
+            "label": "(b)",
+            "marks": 2,
+            "prompt": "Two children sit on a light, horizontal seesaw pivoted at its centre. A child of weight 250 N sits 1.80 m from the pivot. Calculate how far from the pivot a child of weight 360 N must sit for the seesaw to balance.",
+            "solution": "$$360\\,d = 250 \\times 1.80$$ [M1]\n\n$$d = 1.25\\ \\mathrm{m}$$ [A1]",
+            "finalAnswer": "$1.25\\ \\mathrm{m}$"
+          },
+          {
+            "label": "(c)",
+            "marks": 1,
+            "prompt": "Calculate the force exerted by the pivot on the seesaw in (b), ignoring the weight of the seesaw.",
+            "solution": "$R = 250 + 360 = 610\\ \\mathrm{N}$ upwards, because there is no resultant force. [A1]",
+            "finalAnswer": "$610\\ \\mathrm{N}$ upwards"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2.8",
+      "lo": "LO8",
+      "title": "Equilibrium",
+      "content": "A body is in **equilibrium** when it has **no resultant force** and **no resultant torque**:\n\n1. **Translational equilibrium:** $\\sum\\vec{F} = 0$. The body does not accelerate; it is at rest or moves with constant velocity.\n2. **Rotational equilibrium:** $\\sum\\tau = 0$ about any point. The body does not start to rotate.\n\nBoth conditions are needed. A **couple** satisfies the first but not the second; a single force through the c.g. of a free body breaks the first.\n\nFor **three** coplanar forces that are **not parallel** and keep a body in equilibrium:\n\n- the vectors form a **closed triangle** when drawn tip to tail;\n- the **lines of action pass through a single point** (otherwise two of the forces would have a net moment about the intersection of the third's line with them).\n\n::: {.note title=\"Worked example 2.8\"}\nA point is acted on by 3.0 N to the east and 4.0 N to the north. For equilibrium, a third force must be equal and opposite to their resultant: $\\sqrt{3.0^2+4.0^2} = 5.0\\ \\mathrm{N}$, pointing $53^\\circ$ south of west ($\\tan^{-1}(4.0/3.0) = 53.1^\\circ$ below the westward direction).\n:::\n\n::: trap\nChecking only $\\sum F = 0$ and declaring the body in equilibrium. A beam with equal and opposite forces at its ends (a couple) has no resultant force yet rotates.\n:::",
+      "cyu": {
+        "title": "Check Your Understanding 2.8 — LO8",
+        "parts": [
+          {
+            "label": "(a)",
+            "marks": 2,
+            "prompt": "State the two conditions for a body to be in equilibrium.",
+            "solution": "There is **no resultant force** on the body (translational equilibrium). [B1]\n\nThere is **no resultant torque** (moment) about any point (rotational equilibrium). [B1]",
+            "finalAnswer": "No resultant force and no resultant torque"
+          },
+          {
+            "label": "(b)",
+            "marks": 2,
+            "prompt": "A point is acted on by a force of 6.0 N due east, a force of 8.0 N due north and a third force $\\vec{F}$. The point is in equilibrium. Determine the magnitude and direction of $\\vec{F}$.",
+            "solution": "$\\vec{F}$ is **equal and opposite** to the resultant of the other two: $F = \\sqrt{6.0^{2}+8.0^{2}} = 10.0\\ \\mathrm{N}$ [M1]\n\nDirection: $\\tan\\alpha = 8.0/6.0 \\Rightarrow \\alpha = 53.1^\\circ$, so $\\vec{F}$ points $53.1^\\circ$ **south of west** (equivalently $36.9^\\circ$ west of south). [A1]",
+            "finalAnswer": "$10.0\\ \\mathrm{N}$, $53.1^\\circ$ south of west"
+          },
+          {
+            "label": "(c)",
+            "marks": 1,
+            "prompt": "A uniform rod has equal and opposite forces applied at its ends, perpendicular to the rod. State whether it is in equilibrium.",
+            "solution": "**Not in equilibrium:** the resultant force is zero, but the forces form a **couple**, so there is a **resultant torque** and the rod rotates. [B1]",
+            "finalAnswer": "No: zero resultant force but non-zero resultant torque (a couple)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2.9",
+      "lo": "LO9",
+      "title": "Free-body diagrams and vector triangles",
+      "content": "**Free-body diagram (FBD).** Draw the body **alone**, then draw **every force acting on it** as an arrow starting at its point of application:\n\n1. weight $W$ at the centre of gravity, vertically downwards;\n2. a **normal contact force** and **friction** at every surface (or one resultant contact force);\n3. tensions along strings, away from the body; any applied or drag forces;\n4. **label** each arrow; arrows of balanced forces should have **equal lengths**.\n\nDo **not** draw forces that the body exerts on other things, and do not add a \"resultant\" arrow to the diagram of a body in equilibrium.\n\n**Vector triangle.** For three forces in equilibrium, draw them **tip to tail** in any order: the triangle **closes**. Use the sine rule or cosine rule (or Pythagoras for a right-angled triangle) to find unknown sides, or resolve into perpendicular components and set $\\sum F_x = \\sum F_y = 0$.\n\n::: {.diagram id=\"ch02-triangle\" width=\"80%\" caption=\"Three forces in equilibrium on a point, and the closed vector triangle they form\"}\nTEACHING DIAGRAM, two panels. Left (about 60 mm square) \"forces on the lamp\": a point O; a string going up-left at 40 degrees above horizontal with tension T1, a string going up-right at 50 degrees above horizontal with tension T2 (so the strings are at 90 degrees to each other), and a weight W downward; all three arrows from O, labelled T1, T2, W; angles 40° and 50° shown with arcs measured from the horizontal. Right (about 60 mm square) \"closed triangle\": W drawn downward as a navy arrow, then T1 and T2 drawn tip to tail so that they close back to the start (a right-angled triangle), arrowheads continuous round the triangle; labels W, T1, T2; right-angle mark.\n:::\n\n::: {.note title=\"Worked example 2.9\"}\nA 4.0 kg block rests on a rough slope at $20^\\circ$ to the horizontal. The three forces are $W = 39.2\\ \\mathrm{N}$ (down), $N$ (perpendicular to the slope) and friction $f$ (up the slope). Resolving along the slope: $f = W\\sin20^\\circ = 13.4\\ \\mathrm{N}$; perpendicular to the slope: $N = W\\cos20^\\circ = 36.9\\ \\mathrm{N}$.\n:::\n\n::: trap\nDrawing the **resultant** or the **components** as extra arrows on the FBD (double counting), and drawing the normal force **vertical** on a slope.\n:::",
+      "cyu": {
+        "title": "Check Your Understanding 2.9 — LO9",
+        "parts": [
+          {
+            "label": "(a)",
+            "marks": 2,
+            "prompt": "Three forces of 5.0 N, 12 N and $F$ act on a point in equilibrium. The 5.0 N and 12 N forces are at right angles to each other. Sketch the closed vector triangle and calculate $F$.",
+            "solution": "The triangle **closes**, with the 5.0 N and 12 N sides perpendicular and $F$ the third side. [B1]\n\n$$F = \\sqrt{5.0^{2}+12^{2}} = 13\\ \\mathrm{N}$$ [A1]",
+            "finalAnswer": "$13\\ \\mathrm{N}$ (closed right-angled triangle)"
+          },
+          {
+            "label": "(b)",
+            "marks": 2,
+            "prompt": "A 2.0 kg block rests on a rough slope at $30^\\circ$ to the horizontal. Calculate (i) the frictional force and (ii) the normal contact force on the block.",
+            "solution": "(i) Along the slope: $f = mg\\sin30^\\circ = 2.0\\times9.81\\times0.5 = 9.81\\ \\mathrm{N}$, up the slope. [B1]\n\n(ii) Perpendicular to the slope: $N = mg\\cos30^\\circ = 17.0\\ \\mathrm{N}$ [B1]",
+            "finalAnswer": "(i) $9.81\\ \\mathrm{N}$ up the slope; (ii) $17.0\\ \\mathrm{N}$"
+          }
+        ]
+      }
+    }
+  ],
+  "questionTypes": [
+    {
+      "id": "QT 2.1",
+      "slug": "qt-2-1",
+      "title": "Free-body diagrams and Newton's third law pairs",
+      "skills": [
+        "Explain",
+        "Graph"
+      ],
+      "questionCount": 2,
+      "totalMarks": 12,
+      "format": {
+        "howToSpot": "\"draw and label the forces acting on the ...\", \"free-body diagram\", \"state the other force in the Newton's third law pair (action-reaction pair)\", \"explain why ... is not a third law pair\", \"normal contact force when the lift accelerates\". Cues: a book on a table, a parcel on the floor of a lift, a body hanging at rest.",
+        "recipe": [
+          "**Isolate one body** and draw it alone.",
+          "Scan **field forces first** (weight from the Earth; electric or magnetic only if charge or current is mentioned), then **contact forces** where the body touches something (normal contact force, friction, tension).",
+          "Draw each force from its point of application, labelled, and make the arrows of balanced forces **equal in length**. Never draw a force that the body exerts on something else.",
+          "For a Newton's third law pair, **swap the two bodies**, keep the **type** of force, and say which body the new force acts on.",
+          "If the body accelerates, take the direction of acceleration as positive and write resultant force = mass × acceleration."
+        ],
+        "seabPhrasing": [
+          "The two forces act on the **same body**, but the two forces of a Newton's third law pair act on **different bodies** and are of the **same type**.",
+          "The Earth pulls the book with a **gravitational force**; the **other force in the pair** is the **gravitational force** of the book **on the Earth**, **equal in magnitude** and **opposite in direction**."
+        ],
+        "quickTrapCheck": [
+          "Calling two equal and opposite forces on the **same body** a third law pair.",
+          "Writing normal contact force = weight when the body is accelerating (it holds only at constant velocity)."
+        ]
+      },
+      "questions": [
+        {
+          "id": "2.1 Q1",
+          "shortLabel": "Q1",
+          "title": "A book on a table",
+          "marks": 4,
+          "tier": "Foundation",
+          "stem": "A book of weight 6.0 N rests on a horizontal table.\n\n::: {.diagram id=\"ch02-qt21-q1\" width=\"36%\" caption=\"A book at rest on a horizontal table\"}\nWORKSHEET DIAGRAM (no forces drawn). A horizontal table top drawn as a thick navy line with hatching below, about 50 mm long. A rectangular book (about 30 mm x 8 mm, light grey fill, navy outline) sitting on it, centred. A small dot at the centre of the book marked 'c.g.'. Plenty of empty space (at least 25 mm) above and below the book for the student to draw arrows.\nMUST NOT SHOW: any force arrows.\n:::",
+          "parts": [
+            {
+              "label": "(a)",
+              "marks": 2,
+              "spaceType": "none",
+              "prompt": "On the figure, draw and label the forces acting **on the book**. Make the lengths of the arrows show their relative sizes.",
+              "finalAnswer": "Weight $W = 6.0$ N down, normal contact force $N = 6.0$ N up (equal lengths)",
+              "analysis": "**\"the forces acting on the book\"**: only forces **on** the book, so the pull of the book on the table does not belong here. **\"relative sizes\"**: the lengths are marked, so equal forces need equal arrows. Stem keyword: **\"at rest\"**, so the resultant force is zero.",
+              "strategy": "Two bodies touch the book or act on it at a distance: the **Earth** (weight, a field force) and the **table** (contact). Draw each as one arrow from the point of application; because the book is at rest the two must balance.",
+              "working": "::: {.diagram id=\"ch02-qt21-q1-ans\" width=\"36%\" caption=\"Free-body diagram of the book\"}\nANSWER-KEY DIAGRAM. Same table and book as ch02-qt21-q1. Navy arrow W (about 18 mm) pointing DOWN from the c.g. dot at the centre of the book, labelled W = 6.0 N. Navy arrow N (about 18 mm, same length as W) pointing UP from the centre of the book's lower face (or from the contact area), labelled N = 6.0 N.\n:::\n\n**Weight $W$** acts **vertically downwards** from the centre of gravity, and the **normal contact force $N$** acts **vertically upwards** from the surface of contact. [B1]\n\nThe two arrows have **equal lengths**, because the book is at rest and the resultant force is zero ($N = W = 6.0$ N). [B1]",
+              "trap": "Adding a third \"force of the book on the table\" or a \"resultant\" arrow. A free-body diagram shows only the forces acting **on** the chosen body, and a body in equilibrium has no resultant arrow.",
+              "takeaway": "Whenever you are asked for the forces on a body at rest, always draw one arrow for each thing that pulls it or touches it, and make the arrows of a balanced pair the same length."
+            },
+            {
+              "label": "(b)",
+              "marks": 1,
+              "prompt": "State the other force in the Newton's third law pair (action-reaction pair) for the weight of the book.",
+              "finalAnswer": "Gravitational pull of the book on the Earth (upwards, on the Earth)",
+              "analysis": "**\"other force in the Newton's third law pair\"**: switch the two bodies and keep the **type** of force. The weight is the **gravitational pull of the Earth on the book**.",
+              "strategy": "Swap \"Earth\" and \"book\": the other force in the pair is the pull of the book on the Earth, also gravitational, equal in size and opposite in direction. State **which body** it acts on.",
+              "working": "The **gravitational force of the book on the Earth** (equal in magnitude, 6.0 N, directed upwards, acting on the Earth). [B1]",
+              "trap": "Writing \"the normal contact force\". The normal force acts on the same body as the weight, so it can never be the other force in its pair.",
+              "takeaway": "Whenever you are asked for the other force in a Newton's third law pair, always swap the two bodies, keep the type of force, and say which body that force acts on."
+            },
+            {
+              "label": "(c)",
+              "marks": 1,
+              "prompt": "A student says: \"The weight of the book and the normal contact force on the book are equal and opposite, so they are a third-law pair.\" Give one reason why the student is wrong.",
+              "finalAnswer": "Both forces act on the same body (the book), so they cannot be a third-law pair",
+              "analysis": "**\"equal and opposite\"**: true here, but not the test for a third-law pair. **\"give one reason\"**: a single clear reason is enough.",
+              "strategy": "The definition of a pair has two tests: the forces act on **different bodies** and are of the **same type**. Either failure is a valid reason.",
+              "working": "The two forces act on the **same body** (the book), whereas the two forces of a third-law pair act on **different bodies**. [B1]\n\n(Also acceptable: they are different types of force, gravitational and contact.)",
+              "trap": "Saying \"they are not equal\". They **are** equal here (because the book is in equilibrium), so this reason is wrong.",
+              "takeaway": "Whenever two forces are equal and opposite, always ask whether they act on the same body: if so, it is equilibrium, not Newton's third law."
+            }
+          ]
+        },
+        {
+          "id": "2.1 Q2",
+          "shortLabel": "Q2",
+          "title": "A parcel in a lift",
+          "marks": 8,
+          "tier": "Challenge",
+          "stem": "A parcel of mass 4.00 kg rests on the floor of a lift. The lift accelerates upwards at $1.20\\ \\mathrm{m\\,s^{-2}}$.\n\n::: {.keep}\n::: {.diagram id=\"ch02-qt21-q3\" width=\"26%\" caption=\"A parcel on the floor of an accelerating lift\"}\nWORKSHEET DIAGRAM. A rectangular lift cabin outline (about 24 mm wide x 36 mm tall, navy outline), a parcel (square, 10 mm, light grey fill) on its floor, a bold upward arrow outside the cabin to its right (about 14 mm) labelled 'a' (acceleration, 1.20 m s^-1 squared written as a = 1.20 m s^-2). No force arrows.\n:::\n\n:::",
+          "parts": [
+            {
+              "label": "(a)",
+              "marks": 1,
+              "prompt": "State the other force in the Newton's third law pair (action-reaction pair) for the normal contact force exerted by the floor on the parcel.",
+              "finalAnswer": "The normal contact force exerted by the parcel on the floor (downwards, on the floor)",
+              "analysis": "**\"other force in the Newton's third law pair\"** for a **contact** force: same type, **swap** the two bodies (floor and parcel).",
+              "strategy": "The normal force is by the floor **on the parcel**; the other force in the pair is by the parcel **on the floor**.",
+              "working": "The **normal contact force of the parcel on the floor**, downwards and of equal magnitude, acting on the floor. [B1]",
+              "trap": "Naming the weight of the parcel. The weight is a gravitational force by the Earth on the parcel; it is not a force between the floor and the parcel.",
+              "takeaway": "Whenever a contact force is given, always name the other force in its pair as \"the same type of contact force, by the other body\"."
+            },
+            {
+              "label": "(b)",
+              "marks": 2,
+              "prompt": "Calculate the magnitude of the normal contact force on the parcel.",
+              "finalAnswer": "$44.0\\ \\mathrm{N}$",
+              "analysis": "**\"Calculate the magnitude\"**: a numerical value with a unit. Stem keywords: **\"accelerates upwards\"**, so the resultant force on the parcel is **upwards**, equal to $ma$.",
+              "strategy": "Take **upwards as positive**. The only forces on the parcel are $N$ (up) and $W$ (down). The resultant is $N - W = ma$ (resultant force equals mass times acceleration, from earlier study of dynamics).",
+              "working": "$$N - mg = ma \\quad\\Rightarrow\\quad N = m(g + a)$$ [M1]\n\n$$N = 4.00\\,(9.81 + 1.20) = 44.0\\ \\mathrm{N}$$ [A1]",
+              "trap": "Using $N = mg = 39.2\\ \\mathrm{N}$. That is the value only when the lift is **not accelerating**; here the floor must push harder than the weight to accelerate the parcel upwards.",
+              "takeaway": "Whenever a body accelerates upwards, always write \"resultant = N − W = ma\", so N is bigger than W."
+            },
+            {
+              "label": "(c)",
+              "marks": 2,
+              "prompt": "A student states: \"The weight of the parcel and the normal contact force on the parcel are a third-law pair.\" Give two reasons why this is wrong.",
+              "finalAnswer": "Same body, different types; also unequal ($N = 44.0$ N, $W = 39.2$ N) in this lift",
+              "analysis": "**\"two reasons\"**: two separate, correct points. Use the **numbers** from (b): they are **not even equal** in this lift.",
+              "strategy": "Test both properties of a third-law pair (different bodies, same type), and then check the equal-magnitude claim with the data.",
+              "working": "Both forces act on the **same body** (the parcel), but the forces of a third-law pair act on **different bodies**; they are also **different types** (gravitational and contact). [B1]\n\nThe two forces are **not equal**: $N = 44.0\\ \\mathrm{N}$ but $W = mg = 39.2\\ \\mathrm{N}$. A third-law pair is always equal in magnitude. [B1]",
+              "trap": "Giving only one reason twice (\"same body\" and \"not on different bodies\"). The two marks are for **two different** reasons.",
+              "takeaway": "Whenever \"equal and opposite\" is used to claim a third-law pair, always check the body, the type of force and the numbers."
+            },
+            {
+              "label": "(d)",
+              "marks": 1,
+              "prompt": "The lift now moves upwards at constant velocity. State the normal contact force on the parcel.",
+              "finalAnswer": "$39.2\\ \\mathrm{N}$ (equal to the weight)",
+              "analysis": "**\"constant velocity\"**: zero acceleration, so zero resultant force.",
+              "strategy": "With no resultant force, $N = W$.",
+              "working": "$N = W = mg = 39.2\\ \\mathrm{N}$ (the resultant force is zero). [B1]",
+              "trap": "Using $44.0\\ \\mathrm{N}$ again because \"the lift is still going up\". The **acceleration**, not the motion, changes $N$.",
+              "takeaway": "Whenever the velocity is constant, always set the resultant force to zero, whatever the direction of motion."
+            },
+            {
+              "label": "(e)",
+              "marks": 2,
+              "prompt": "The lift cable breaks and the lift and parcel fall freely together. Ignoring air resistance, state the normal contact force on the parcel and explain your answer.",
+              "finalAnswer": "$0$: parcel and floor both accelerate at $g$, so the floor need not push on the parcel",
+              "analysis": "**\"fall freely together\"**: both have acceleration $g$ downwards. **\"state ... and explain\"**: a value and a reason.",
+              "strategy": "Apply the same equation with $a = g$ downwards: the weight alone provides the acceleration $g$, so nothing more is needed from the floor.",
+              "working": "The normal contact force is **zero**. [B1]\n\nThe parcel and the floor **accelerate downwards at $g$**; the **weight alone** gives the parcel this acceleration, so the floor does not need to push on it ($mg - N = mg \\Rightarrow N = 0$). [B1]",
+              "trap": "Saying \"the parcel has no weight\". Its weight is unchanged ($39.2\\ \\mathrm{N}$); what disappears is the **contact force**.",
+              "takeaway": "Whenever \"weightless\" is claimed in free fall, always say the weight remains but the contact force is zero."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "QT 2.2",
+      "slug": "qt-2-2",
+      "title": "Fluid forces: buoyant force (upthrust), drag and terminal velocity",
+      "skills": [
+        "Explain",
+        "Graph"
+      ],
+      "questionCount": 1,
+      "totalMarks": 8,
+      "format": {
+        "howToSpot": "\"falls through oil / water / air\", \"constant speed\", \"terminal velocity\", \"explain how the upthrust arises\", \"air resistance\", \"all the forces acting on the sphere\". Cues: a sphere or parachutist moving through a fluid, a liquid column in the diagram.",
+        "recipe": [
+          "Draw the three-force free-body diagram: weight $W$ **down**, buoyant force (upthrust) $U$ **up**, drag $D$ **up** (opposite to the velocity).",
+          "At constant speed the resultant force is zero, so $U + D = W$: make the weight arrow as long as the other two together.",
+          "At release the speed is zero, so $D = 0$ and $W > U$: the body **accelerates downwards**.",
+          "As the speed increases, $D$ increases, so the resultant force falls to zero: **zero acceleration, constant terminal velocity**.",
+          "Origin of the buoyant force: **pressure increases with depth**, so the force on the lower surface exceeds that on the upper surface. Qualitative only: the buoyant force is never calculated at 9478."
+        ],
+        "seabPhrasing": [
+          "As the speed **increases**, the drag **increases** until **$U + D = W$**. The **resultant force is zero**, so the **acceleration is zero** and the sphere moves at **constant (terminal) velocity**.",
+          "The **pressure increases with depth**, so the **upward force on the lower surface is greater than the downward force on the upper surface**; the **net upward force** is the buoyant force."
+        ],
+        "quickTrapCheck": [
+          "Leaving out the buoyant force, or drawing drag **downwards** \"because the body moves down\".",
+          "Writing \"drag stops the sphere\" instead of \"drag increases until the forces balance\"."
+        ]
+      },
+      "questions": [
+        {
+          "id": "2.2 Q1",
+          "shortLabel": "Q1",
+          "title": "A sphere falling in oil",
+          "marks": 8,
+          "tier": "Standard",
+          "stem": "A small steel sphere is released from rest at the surface of a tall column of oil. It accelerates for a short time and then falls at a constant speed.\n\n::: {.diagram id=\"ch02-qt21-q2\" width=\"26%\" caption=\"A sphere falling through a column of oil\"}\nWORKSHEET DIAGRAM (no forces drawn). A tall narrow rectangular container outline about 22 mm wide x 60 mm tall (navy outline), oil level line near the top; a circle of about 9 mm diameter (light grey fill) inside, about 2/3 of the way down, with a small dot at its centre. Space either side of the sphere for arrows.\nMUST NOT SHOW: any arrows or labels.\n:::",
+          "parts": [
+            {
+              "label": "(a)",
+              "marks": 2,
+              "spaceType": "none",
+              "prompt": "On the figure, draw and label all the forces acting on the sphere while it is falling at constant speed. Show their relative sizes.",
+              "finalAnswer": "$W$ down; upthrust $U$ and drag $D$ up; $W = U + D$ (arrow lengths)",
+              "analysis": "**\"all the forces\"**: there are **three**, not two: the sphere is **in a liquid**, so there is an upthrust as well as drag. **\"constant speed\"**: the resultant force is zero, which sets the arrow lengths. **\"relative sizes\"**: the lengths are marked.",
+              "strategy": "List by what touches or acts on the sphere: Earth (weight, down); oil (drag, opposite to the motion, so up; upthrust, up). Because the resultant is zero, $W = U + D$, so the weight arrow is as long as the other two together.",
+              "working": "::: {.diagram id=\"ch02-qt21-q2-ans\" width=\"26%\" caption=\"Free-body diagram of the falling sphere\"}\nANSWER-KEY DIAGRAM. Same container and sphere as ch02-qt21-q2. Navy arrows from the sphere's centre: W downward (length 20 mm), labelled W; D upward (length 12 mm), labelled D; U upward (length 8 mm), labelled U; U and D drawn slightly offset so both are visible. Lengths show W = U + D.\n:::\n\nThree forces drawn with correct directions and labels: weight $W$ **downwards**, drag $D$ **upwards** (opposite to the motion) and upthrust $U$ **upwards**. [B1]\n\nThe **weight arrow is equal in length to the sum of the other two** ($W = U + D$), because the resultant force is zero. [B1]",
+              "trap": "Leaving out the **upthrust**, or drawing the drag **downwards** \"because the sphere is going down\". Drag always opposes the motion.",
+              "takeaway": "Whenever a body moves steadily through a fluid, always draw weight, drag (against the velocity) and upthrust, and make the arrows balance."
+            },
+            {
+              "label": "(b)",
+              "marks": 2,
+              "prompt": "Explain how the oil exerts an upthrust on the sphere.",
+              "finalAnswer": "Pressure increases with depth, so the upward force on the lower surface exceeds the downward force on the upper surface",
+              "analysis": "**\"Explain how\"**: a cause is needed, not just \"the oil pushes up\". The key physical idea is that fluid **pressure increases with depth**; no calculation is wanted.",
+              "strategy": "Compare the top and bottom of the sphere: different depths, different pressures, different forces. The **difference** is the upthrust.",
+              "working": "The **pressure in the oil increases with depth**, so the pressure on the **lower surface** of the sphere is **greater** than on its upper surface. [B1]\n\nThe **upward force on the lower surface is greater than the downward force on the upper surface**; the **net upward force** is the upthrust. [B1]",
+              "trap": "Saying \"the oil is denser than the steel\". That would be about floating, and the steel sphere is denser than the oil. The mark is for the **pressure difference** between the top and the bottom.",
+              "takeaway": "Whenever you are asked how upthrust arises, always say that pressure increases with depth, so the force on the lower surface exceeds the force on the upper surface."
+            },
+            {
+              "label": "(c)",
+              "marks": 1,
+              "prompt": "State, in terms of the forces on the sphere, why its speed is constant.",
+              "finalAnswer": "The resultant force is zero ($W = U + D$)",
+              "analysis": "**\"in terms of the forces\"**: the answer must mention the **resultant force** (or balanced forces), not simply \"terminal velocity\".",
+              "strategy": "Link the diagram of (a) to the motion: balanced forces mean no change in velocity.",
+              "working": "The **resultant force on the sphere is zero** (the weight equals the sum of the upthrust and the drag), so there is **no acceleration**. [B1]",
+              "trap": "Writing \"because it has reached terminal velocity\". That restates the question instead of explaining it.",
+              "takeaway": "Whenever speed is constant, always write \"resultant force is zero\" and name the forces that balance."
+            },
+            {
+              "label": "(d)",
+              "marks": 2,
+              "prompt": "Explain, with reference to the drag on the sphere, why the speed increases at first and then becomes constant.",
+              "finalAnswer": "Drag is zero at first; $W > U + D$ so it accelerates; drag grows with speed until $U + D = W$",
+              "analysis": "**\"with reference to the drag\"**: describe how the drag **changes** with speed. **\"at first ... then\"**: two stages are needed, each with its own resultant force.",
+              "strategy": "At release $D = 0$ (drag depends on speed), so the weight exceeds the upthrust and the resultant is downwards. As the speed rises $D$ rises until the three forces balance.",
+              "working": "At first the speed is small, so the **drag is small** and the **weight is greater than $U + D$**: the resultant force is downwards and the sphere **accelerates**. [B1]\n\nAs the speed **increases, the drag increases**, until **$D + U = W$**; the resultant force is then zero and the speed stays constant. [B1]",
+              "trap": "Writing \"the drag stops the sphere\". Drag does not stop the sphere; it only **reduces the acceleration** until the forces balance.",
+              "takeaway": "Whenever a body speeds up and then moves at constant speed in a fluid, always say that drag rises with speed until it balances the other forces."
+            },
+            {
+              "label": "(e)",
+              "marks": 1,
+              "prompt": "State the other force in the Newton's third law pair (action-reaction pair) for the drag force that the oil exerts on the sphere.",
+              "finalAnswer": "The viscous force of the sphere on the oil, acting downwards on the oil",
+              "analysis": "**\"other force in the Newton's third law pair\"**: swap the bodies. The drag is a force **by the oil on the sphere**.",
+              "strategy": "Keep the type (viscous) and reverse direction: the force is by the sphere on the oil.",
+              "working": "The **viscous (drag) force of the sphere on the oil**, equal in magnitude, **downwards**, acting on the oil. [B1]",
+              "trap": "Giving the weight (or the buoyant force) as the other force in the pair. Neither is a force between the sphere and the oil of the same type as the drag, and the weight acts on the sphere itself.",
+              "takeaway": "Whenever you name the other force in a third law pair, always give the body it acts on and keep the type of force."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "QT 2.3",
+      "slug": "qt-2-3",
+      "title": "Hooke's law, force–extension graphs and springs in combination",
+      "skills": [
+        "Calc",
+        "Graph",
+        "Data"
+      ],
+      "questionCount": 3,
+      "totalMarks": 20,
+      "format": {
+        "howToSpot": "\"force constant\", \"obeys Hooke's law\", \"limit of proportionality\", \"determine from the graph\", \"springs in series / in parallel\", a table or graph of force against extension, a mass hanging from springs.",
+        "recipe": [
+          "Convert every extension to **metres** and every mass to a **weight** ($W = mg$).",
+          "From a graph, take the **gradient of the straight-line region** with a **large triangle**: $k = \\Delta F/\\Delta x$.",
+          "**Check the limit of proportionality** before using $F = kx$: compare the force (or extension) with the end of the straight part.",
+          "Series (**same force** in each spring, extensions add): $\\dfrac{1}{k} = \\dfrac{1}{k_1} + \\dfrac{1}{k_2}$. Parallel (**same extension**, forces add): $k = k_1 + k_2$.",
+          "For a combination, the spring with the **weaker limit of proportionality** governs the largest load."
+        ],
+        "seabPhrasing": [
+          "The extension is **directly proportional** to the applied force **provided the limit of proportionality is not exceeded**.",
+          "The load is **beyond the limit of proportionality**, so $F = kx$ **does not apply** and the extension is **greater** than the value predicted by Hooke's law."
+        ],
+        "quickTrapCheck": [
+          "Using millimetres, or the whole length of the spring, instead of the **extension in metres**.",
+          "Adding force constants for springs in **series** (that is the parallel rule)."
+        ]
+      },
+      "questions": [
+        {
+          "id": "2.3 Q1",
+          "shortLabel": "Q1",
+          "title": "A spring and a hanging mass",
+          "marks": 4,
+          "tier": "Foundation",
+          "stem": "A spring obeys Hooke's law and has a force constant of $250\\ \\mathrm{N\\,m^{-1}}$.",
+          "parts": [
+            {
+              "label": "(a)",
+              "marks": 1,
+              "prompt": "Calculate the force needed to extend the spring by 36.0 mm.",
+              "finalAnswer": "$9.00\\ \\mathrm{N}$",
+              "analysis": "**\"Calculate the force\"**: use $F = kx$. **\"36.0 mm\"**: the extension is in millimetres, so it must be converted to metres before use with $k$ in $\\mathrm{N\\,m^{-1}}$.",
+              "strategy": "Convert first ($36.0\\ \\mathrm{mm} = 0.0360\\ \\mathrm{m}$), then substitute into $F = kx$.",
+              "working": "$$F = kx = 250 \\times 0.0360 = 9.00\\ \\mathrm{N}$$ [A1]",
+              "trap": "Using $x = 36.0$ without converting the unit: this gives $9000\\ \\mathrm{N}$, a thousand times too large.",
+              "takeaway": "Whenever $k$ is in $\\mathrm{N\\,m^{-1}}$, always convert the extension to metres before substituting."
+            },
+            {
+              "label": "(b)",
+              "marks": 2,
+              "prompt": "A mass of 0.500 kg hangs at rest from the spring. Calculate the extension of the spring.",
+              "finalAnswer": "$0.0196\\ \\mathrm{m}$ ($19.6$ mm)",
+              "analysis": "**\"hangs at rest\"**: the spring force equals the **weight**, so $kx = mg$. **\"extension\"**: not the total length.",
+              "strategy": "Two steps: weight from $W = mg$, then $x = W/k$.",
+              "working": "$$kx = mg \\quad\\Rightarrow\\quad x = \\frac{mg}{k} = \\frac{0.500 \\times 9.81}{250}$$ [M1]\n\n$$x = 0.0196\\ \\mathrm{m} = 19.6\\ \\mathrm{mm}$$ [A1]",
+              "trap": "Forgetting the conversion from mass to weight: $x = 0.500/250 = 0.00200\\ \\mathrm{m}$ uses kilograms where Hooke's law needs newtons.",
+              "takeaway": "Whenever a mass hangs from a spring, always convert to weight $mg$ before using $F = kx$."
+            },
+            {
+              "label": "(c)",
+              "marks": 1,
+              "prompt": "State what is meant by the force constant of a spring.",
+              "finalAnswer": "Force per unit extension",
+              "analysis": "**\"force constant\"**: define in words and, if you wish, with the symbol equation. The unit $\\mathrm{N\\,m^{-1}}$ hints at the definition.",
+              "strategy": "Rearrange $F = kx$: $k = F/x$.",
+              "working": "The force constant is the **force per unit extension**, $k = F/x$ (the gradient of the straight part of the force–extension graph). [B1]",
+              "trap": "Writing \"the force needed to stretch the spring\". It is the force **per unit extension**.",
+              "takeaway": "Whenever a constant has a unit \"A per B\", always define it as \"A per unit B\"."
+            }
+          ]
+        },
+        {
+          "id": "2.3 Q2",
+          "shortLabel": "Q2",
+          "title": "Force–extension data for a spring",
+          "marks": 7,
+          "tier": "Standard",
+          "stem": "A student measures the extension $x$ of a spring for different forces $F$.\n\n| $x$ / cm | 0 | 2.0 | 4.0 | 6.0 | 8.0 | 10.0 | 12.0 | 14.0 |\n|---|---|---|---|---|---|---|---|---|\n| $F$ / N | 0 | 1.6 | 3.2 | 4.8 | 6.4 | 8.0 | 9.2 | 10.0 |\n\nThe results are plotted in the graph.\n\n::: {.diagram id=\"ch02-qt22-q2\" width=\"62%\" caption=\"Force against extension for the spring\"}\nWORKSHEET DIAGRAM (graph, no construction). Graph about 105 mm x 70 mm on light graph-paper grid. x axis 'extension x / cm' 0 to 16, major 2, minor 0.5; y axis 'force F / N' 0 to 12, major 2, minor 0.5. Eight plotted points (small navy crosses) at the table values. A smooth navy line: straight from the origin through the points up to (10.0, 8.0), then curving towards the x axis through (12.0, 9.2) and (14.0, 10.0).\nMUST NOT SHOW: gradient triangle or any annotations.\n:::",
+          "parts": [
+            {
+              "label": "(a)",
+              "marks": 1,
+              "prompt": "State Hooke's law.",
+              "finalAnswer": "Extension is directly proportional to the applied force, within the limit of proportionality",
+              "analysis": "**\"State\"**: a short, exact sentence. The **condition** (limit of proportionality) is part of the law.",
+              "strategy": "Give the proportionality, name the quantities (**extension** and **force**), and include the condition.",
+              "working": "The **extension** of a spring is **directly proportional** to the **applied force**, **provided the limit of proportionality is not exceeded**. [B1]",
+              "trap": "Omitting the condition, or writing \"length is proportional to force\" (it is the **extension**).",
+              "takeaway": "Whenever you state a proportionality law, always include the condition under which it holds."
+            },
+            {
+              "label": "(b)",
+              "marks": 2,
+              "spaceType": "none",
+              "prompt": "Use the graph to determine the force constant of the spring, in $\\mathrm{N\\,m^{-1}}$.",
+              "finalAnswer": "$80\\ \\mathrm{N\\,m^{-1}}$ (accept 78 to 82)",
+              "analysis": "**\"determine ... from the graph\"**: use the **gradient of the straight part**, with a large triangle, not a single data point. **\"in $\\mathrm{N\\,m^{-1}}$\"**: the extension axis is in **cm**, so convert.",
+              "strategy": "Choose two points far apart on the straight line (not the first or last data points if they are off the line). Gradient $= \\Delta F/\\Delta x$, then convert cm to m.",
+              "working": "::: {.diagram id=\"ch02-qt22-q2-ans\" width=\"62%\" caption=\"Gradient triangle on the straight part of the graph\"}\nANSWER-KEY DIAGRAM. Same graph as ch02-qt22-q2, with a dashed accent-colour gradient triangle on the straight part: horizontal side from (2.0, 1.6) to (10.0, 1.6), vertical side from (10.0, 1.6) to (10.0, 8.0); labels 'delta x = 8.0 cm' under the horizontal side and 'delta F = 6.4 N' beside the vertical side.\n:::\n\n$$k = \\text{gradient} = \\frac{\\Delta F}{\\Delta x} = \\frac{8.0 - 1.6}{(10.0 - 2.0)\\times10^{-2}}$$ [M1]\n\n$$k = 80\\ \\mathrm{N\\,m^{-1}} \\quad(= 0.80\\ \\mathrm{N\\,cm^{-1}})$$ [A1]",
+              "trap": "Leaving the answer as $0.80$ (N per cm) when the unit asked for is $\\mathrm{N\\,m^{-1}}$; or using a **small** triangle, which makes the reading error large.",
+              "takeaway": "Whenever the force constant is asked from a graph, always take the gradient of the straight part with a large triangle and convert the units."
+            },
+            {
+              "label": "(c)",
+              "marks": 1,
+              "prompt": "State the limit of proportionality of the spring, in terms of the extension.",
+              "finalAnswer": "Extension $10.0$ cm (force $8.0$ N)",
+              "analysis": "**\"limit of proportionality\"**: the point where the graph **stops being straight**. **\"in terms of the extension\"**: give the extension, not just the force.",
+              "strategy": "Read where the plotted line begins to curve: the points up to $x = 10.0$ cm lie on a straight line through the origin.",
+              "working": "The graph is straight up to an extension of **10.0 cm** (a force of 8.0 N); beyond this it curves. [B1]",
+              "trap": "Quoting the last point on the graph, 14.0 cm. The limit is where the **straight line ends**.",
+              "takeaway": "Whenever the limit of proportionality is asked, always find where the straight line from the origin ends."
+            },
+            {
+              "label": "(d)",
+              "marks": 2,
+              "prompt": "A load of mass 0.80 kg is hung from the spring. Show that the extension of the spring can be found from Hooke's law.",
+              "finalAnswer": "$x = 9.81$ cm $< 10.0$ cm, within the limit",
+              "analysis": "**\"Show that ... can be found from Hooke's law\"**: the mark is for **checking the condition**, that the load lies within the limit of proportionality, as well as for the value.",
+              "strategy": "Find the weight, compare it with the limiting force 8.0 N (or find $x = W/k$ and compare it with 10.0 cm).",
+              "working": "$$W = mg = 0.80 \\times 9.81 = 7.848\\ \\mathrm{N}, \\qquad x = \\frac{W}{k} = \\frac{7.848}{80} = 0.0981\\ \\mathrm{m}$$ [M1]\n\n$x = 9.81\\ \\mathrm{cm}$, which is **less than 10.0 cm** (equivalently, $7.85\\ \\mathrm{N} < 8.0\\ \\mathrm{N}$), so the load is **within the limit of proportionality** and $F = kx$ applies. [A1]",
+              "trap": "Giving only the value of $x$ with no comparison against the limit. In a \"show that ... can be used\" question the comparison is the mark.",
+              "takeaway": "Whenever you apply Hooke's law to a new load, always compare the load or extension with the limit of proportionality and say so."
+            },
+            {
+              "label": "(e)",
+              "marks": 1,
+              "prompt": "A load of mass 1.2 kg is hung from the spring. Explain why the extension cannot be calculated using the force constant found in (b).",
+              "finalAnswer": "$W = 11.8$ N exceeds the 8.0 N limit, so extension is no longer proportional to force",
+              "analysis": "**\"Explain why ... cannot\"**: the reason is the **limit of proportionality**; use a number.",
+              "strategy": "Compute the weight and compare it with 8.0 N.",
+              "working": "$W = 1.2 \\times 9.81 = 11.8\\ \\mathrm{N}$, which is **greater than the 8.0 N limit of proportionality**, so $x$ is **no longer proportional to $F$** and $F = kx$ does not apply. [B1]",
+              "trap": "Saying \"the spring breaks\". The spring has passed the limit of proportionality, not necessarily its breaking point.",
+              "takeaway": "Whenever the load is beyond the straight part of the graph, always say F = kx is invalid and read the extension from the graph instead."
+            }
+          ]
+        },
+        {
+          "id": "2.3 Q3",
+          "shortLabel": "Q3",
+          "title": "Two springs of unequal stiffness",
+          "marks": 9,
+          "tier": "Challenge",
+          "stem": "Spring A has force constant $60.0\\ \\mathrm{N\\,m^{-1}}$. Spring B has force constant $40.0\\ \\mathrm{N\\,m^{-1}}$ for forces up to 5.0 N. The force–extension graph for B is shown. Spring A obeys Hooke's law for forces well above 8 N. The springs are connected in series and a mass hangs from the lower end.\n\n::: {.diagram id=\"ch02-qt22-q3-springs\" width=\"22%\" caption=\"Springs A and B in series supporting a mass\"}\nWORKSHEET DIAGRAM. A fixed support (hatched horizontal bar) at the top; spring A (coil drawn as a zigzag, about 22 mm long) hanging from it, labelled A; spring B (zigzag, about 22 mm long) hanging from the bottom of A, labelled B; a rectangular mass (8 x 6 mm, light grey) hanging from B, labelled 'mass'. Connections drawn as short vertical straight lines.\n:::\n\n::: {.diagram id=\"ch02-qt22-q3\" width=\"58%\" caption=\"Force against extension for spring B\"}\nWORKSHEET DIAGRAM (graph). About 100 mm x 62 mm, light graph-paper grid. x axis 'extension x / cm' 0 to 20, major 2.5? use major 5 and minor 1; y axis 'force F / N' 0 to 8, major 1, minor 0.25. A navy line straight from the origin to (12.5, 5.0), then curving to flatten: through (15.0, 5.5), (17.5, 5.9), (20.0, 6.2).\nMUST NOT SHOW: any annotation.\n:::",
+          "parts": [
+            {
+              "label": "(a)",
+              "marks": 3,
+              "prompt": "Show that the force constant $k$ of the two springs in series is given by $\\dfrac{1}{k} = \\dfrac{1}{k_\\mathrm{A}} + \\dfrac{1}{k_\\mathrm{B}}$.",
+              "finalAnswer": "Same force $F$ in both; extensions add: $F/k = F/k_A + F/k_B$",
+              "analysis": "**\"Show that\"**: the result is printed, so the marks are for the **reasoning chain**. **\"in series\"**: the same force passes through both springs; the extensions add.",
+              "strategy": "Write the three Hooke's-law equations (for A, for B and for the combination), use the series rule for forces and extensions, then cancel the common force $F$.",
+              "working": "The **same force $F$** (the tension) acts on each spring, because they are connected end to end. [B1]\n\nThe **total extension is the sum** of the extensions: $x = x_\\mathrm{A} + x_\\mathrm{B}$, so $\\dfrac{F}{k} = \\dfrac{F}{k_\\mathrm{A}} + \\dfrac{F}{k_\\mathrm{B}}$. [M1]\n\nDividing by $F$: $\\dfrac{1}{k} = \\dfrac{1}{k_\\mathrm{A}} + \\dfrac{1}{k_\\mathrm{B}}$ (shown). [A1]",
+              "trap": "Adding the force constants ($k = k_\\mathrm{A} + k_\\mathrm{B}$) or averaging them. That is the rule for **parallel** springs; in series the combination is **softer** than either spring.",
+              "takeaway": "Whenever springs are in series, always say \"same force, extensions add\"; in parallel, \"same extension, forces add\"."
+            },
+            {
+              "label": "(b)",
+              "marks": 1,
+              "prompt": "Calculate the force constant of the combination.",
+              "finalAnswer": "$24.0\\ \\mathrm{N\\,m^{-1}}$",
+              "analysis": "**\"the combination\"**: use the series result of (a).",
+              "strategy": "Substitute into $\\dfrac{1}{k}$ and invert; check that $k$ is smaller than both individual constants.",
+              "working": "$$\\frac{1}{k} = \\frac{1}{60.0} + \\frac{1}{40.0} \\quad\\Rightarrow\\quad k = \\frac{60.0\\times40.0}{100.0} = 24.0\\ \\mathrm{N\\,m^{-1}}$$ [A1]",
+              "trap": "Giving $\\frac{1}{k} = 0.0417$ and stopping. The question asks for $k$, so invert.",
+              "takeaway": "Whenever you add reciprocals, always invert the final value and check it is less than the smallest spring constant."
+            },
+            {
+              "label": "(c)",
+              "marks": 2,
+              "prompt": "A mass of 0.400 kg hangs from the combination. Calculate the extension of spring B.",
+              "finalAnswer": "$0.0981\\ \\mathrm{m}$ ($9.81$ cm)",
+              "analysis": "**\"extension of spring B\"**: use B's own force constant and the force it carries, which in series is the **full weight**.",
+              "strategy": "Tension in B = weight of the mass (series). Then $x_\\mathrm{B} = F/k_\\mathrm{B}$.",
+              "working": "Tension in B equals the weight: $F = 0.400 \\times 9.81 = 3.924\\ \\mathrm{N}$. [M1]\n\n$$x_\\mathrm{B} = \\frac{F}{k_\\mathrm{B}} = \\frac{3.924}{40.0} = 0.0981\\ \\mathrm{m} \\quad(9.81\\ \\mathrm{cm})$$ [A1]",
+              "trap": "Using half the weight \"because there are two springs\". In series each spring carries the **whole** weight.",
+              "takeaway": "Whenever springs hang in series, always give each spring the full load and find each extension separately."
+            },
+            {
+              "label": "(d)",
+              "marks": 2,
+              "spaceType": "none",
+              "prompt": "Use the graph to determine the greatest mass that can hang from the combination while both springs still obey Hooke's law.",
+              "finalAnswer": "$0.510\\ \\mathrm{kg}$",
+              "analysis": "**\"greatest mass ... both springs obey Hooke's law\"**: the **smaller** of the two limits controls. Spring A is fine well above 8 N; spring B's graph leaves the straight line at 5.0 N.",
+              "strategy": "Read the end of the straight part of B's graph ($F = 5.0\\ \\mathrm{N}$ at $x = 12.5$ cm) and set $mg$ equal to it.",
+              "working": "::: {.diagram id=\"ch02-qt22-q3-ans\" width=\"58%\" caption=\"Limit of proportionality of spring B\"}\nANSWER-KEY DIAGRAM. Same graph as ch02-qt22-q3 with a dashed accent-coloured line from (12.5, 0) up to (12.5, 5.0) and across to the y axis at 5.0, a dot at (12.5, 5.0) labelled 'limit: 5.0 N'; also a dashed horizontal line at F = 5.89 N reaching the curve, labelled '5.89 N' on the y axis.\n:::\n\nSpring B stays on the straight part up to **5.0 N** (extension 12.5 cm); the limit of the combination is set by this smaller limit. [M1]\n\n$$m_\\mathrm{max} = \\frac{F}{g} = \\frac{5.0}{9.81} = 0.510\\ \\mathrm{kg}$$ [A1]",
+              "trap": "Using 8 N (spring A's limit) or averaging the two limits. The combination fails Hooke's law as soon as the **weaker** spring does.",
+              "takeaway": "Whenever two springs share a load, always use the limit of proportionality of the spring that reaches it first."
+            },
+            {
+              "label": "(e)",
+              "marks": 1,
+              "prompt": "A mass of 0.600 kg is hung instead. State, with a reason, whether the total extension is greater or less than the value calculated from $F = kx$ with $k$ from (b).",
+              "finalAnswer": "Greater: $W = 5.89$ N exceeds 5.0 N, where B's extension per unit force increases",
+              "analysis": "**\"greater or less ... with a reason\"**: a decision plus a reason from the **graph**. The weight is 5.89 N, above B's 5.0 N limit.",
+              "strategy": "Beyond the limit, B's graph curves towards the extension axis: the **same force gives more extension** than the straight-line prediction.",
+              "working": "$W = 0.600 \\times 9.81 = 5.89\\ \\mathrm{N}$ is **above the 5.0 N limit** of spring B, where its graph **curves**, so B extends **more** than $F/k_\\mathrm{B}$ predicts: the total extension is **greater** than the calculated value. [B1]",
+              "trap": "Choosing \"less\" because \"the spring is getting stiffer\". Beyond the limit the gradient of the $F$–$x$ graph **decreases** (the spring is **softer**).",
+              "takeaway": "Whenever the load passes the limit of proportionality, always say the extension is larger than the straight-line (Hooke) prediction."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "QT 2.4",
+      "slug": "qt-2-4",
+      "title": "Moments, couples and centre of gravity",
+      "skills": [
+        "Calc",
+        "Explain"
+      ],
+      "questionCount": 2,
+      "totalMarks": 13,
+      "format": {
+        "howToSpot": "\"moment of the force about\", \"torque of the couple\", \"two equal and opposite forces\", \"centre of gravity of the assembly\", \"freely suspended\", \"explain why it rotates\". Cues: a spanner or wheel, a rod with a mass fixed at one end, a body hanging from a pin.",
+        "recipe": [
+          "Mark the pivot and draw the **line of action** of the force. Moment $= F\\,d_\\perp = F\\,r\\sin\\theta$, in N m, where $\\theta$ is the angle between the force and the line from the pivot.",
+          "Couple: torque $= F \\times$ the **separation of the two lines of action**; the resultant force is **zero**.",
+          "Composite c.g.: take moments of every part's **weight** about **one fixed point**: $x_{\\text{c.g.}} = \\sum W x / \\sum W$.",
+          "A suspended body hangs with its c.g. **vertically below** the point of suspension."
+        ],
+        "seabPhrasing": [
+          "A couple has **no resultant force**, so the **centre of gravity does not accelerate**; the **torque** produces **rotation only**, about the centre of gravity.",
+          "The weight acts at the **centre of gravity**; its **moment about the point of suspension is zero** only if the c.g. is **vertically below** the point."
+        ],
+        "quickTrapCheck": [
+          "Using the distance **along** the arm instead of the **perpendicular** distance.",
+          "Averaging positions instead of **weighting** them by the weights."
+        ]
+      },
+      "questions": [
+        {
+          "id": "2.4 Q1",
+          "shortLabel": "Q1",
+          "title": "Turning a nut with a spanner",
+          "marks": 4,
+          "tier": "Foundation",
+          "stem": "A spanner of length 0.250 m is used to turn a nut. The force is applied at the end of the spanner, and the nut is the pivot.",
+          "parts": [
+            {
+              "label": "(a)",
+              "marks": 1,
+              "prompt": "The force of 46.0 N is applied at $90^\\circ$ to the spanner. Calculate the moment of the force about the nut.",
+              "finalAnswer": "$11.5\\ \\mathrm{N\\,m}$",
+              "analysis": "**\"moment ... about the nut\"**: force times the **perpendicular** distance from the nut. **\"at $90^\\circ$ to the spanner\"**: the perpendicular distance is the whole length 0.250 m.",
+              "strategy": "Since the force is perpendicular to the spanner, no resolving is needed.",
+              "working": "$$\\text{moment} = F\\,d = 46.0 \\times 0.250 = 11.5\\ \\mathrm{N\\,m}$$ [A1]",
+              "trap": "Quoting the unit as N or J. A moment is in **N m** (not a joule, although the base units look alike).",
+              "takeaway": "Whenever the force is perpendicular to the arm, always multiply the force by the full length of the arm."
+            },
+            {
+              "label": "(b)",
+              "marks": 2,
+              "prompt": "The same force of 46.0 N is now applied at $60^\\circ$ to the spanner. Calculate the moment of the force about the nut.",
+              "finalAnswer": "$9.96\\ \\mathrm{N\\,m}$",
+              "analysis": "**\"at $60^\\circ$ to the spanner\"**: the line of action is **not** perpendicular to the spanner, so $d_\\perp = 0.250\\sin60^\\circ$ (angle measured from the spanner).",
+              "strategy": "Draw the line of action and drop a perpendicular from the nut: $d_\\perp = r\\sin\\theta$ where $\\theta$ is the angle between the force and the spanner.",
+              "working": "$$d_\\perp = 0.250\\sin60^\\circ = 0.2165\\ \\mathrm{m}$$ [M1]\n\n$$\\text{moment} = 46.0 \\times 0.2165 = 9.96\\ \\mathrm{N\\,m}$$ [A1]",
+              "trap": "Using $\\cos60^\\circ$ (which gives $5.75\\ \\mathrm{N\\,m}$). The angle given is between the **force and the spanner**, so the perpendicular distance uses the **sine**.",
+              "takeaway": "Whenever a force is not perpendicular to the arm, always use $d_\\perp = r\\sin\\theta$ with $\\theta$ the angle between the arm and the force."
+            },
+            {
+              "label": "(c)",
+              "marks": 1,
+              "prompt": "Define the moment of a force about a point.",
+              "finalAnswer": "Force x perpendicular distance from the point to the line of action",
+              "analysis": "**\"Define\"**: a precise sentence containing the **perpendicular distance** and the **line of action**.",
+              "strategy": "Use the form \"product of the force and the perpendicular distance from the point to the line of action of the force\".",
+              "working": "The moment of a force about a point is the **product of the force** and the **perpendicular distance** from the point to the **line of action** of the force. [B1]",
+              "trap": "Omitting \"perpendicular\" (writing \"force times distance from the pivot\").",
+              "takeaway": "Whenever you define a moment, always say \"perpendicular distance to the line of action\"."
+            }
+          ]
+        },
+        {
+          "id": "2.4 Q2",
+          "shortLabel": "Q2",
+          "title": "A rod with a sphere at one end",
+          "marks": 9,
+          "tier": "Challenge",
+          "stem": "A uniform rod PQ of length 0.800 m and mass 0.600 kg has a small sphere of mass 0.400 kg fixed at end P. The assembly lies at rest on a smooth horizontal table, shown from above.\n\n::: {.diagram id=\"ch02-qt23-q3\" width=\"52%\" caption=\"The rod and sphere seen from above\"}\nWORKSHEET DIAGRAM. A horizontal rod drawn to scale (80 mm = 0.800 m, so 100 mm per metre) as a thin rectangle 4 mm tall, end Q on the left and end P on the right (labelled Q and P below the ends); a filled circle (about 6 mm diameter, navy) at the P end representing the sphere, labelled 'sphere'. A dimension arrow along the rod underneath labelled '0.800 m'. No forces drawn.\n:::",
+          "parts": [
+            {
+              "label": "(a)",
+              "marks": 3,
+              "prompt": "Calculate the distance of the centre of gravity of the assembly (rod and sphere) from end Q.",
+              "finalAnswer": "$0.560\\ \\mathrm{m}$ from Q",
+              "analysis": "**\"centre of gravity of the assembly\"**: a **composite** body, so take moments of the **weights** of the parts. **\"uniform rod\"**: its own weight acts at its **midpoint**, 0.400 m from Q. The sphere is **small**, so it acts at P, 0.800 m from Q.",
+              "strategy": "Choose Q as the reference point. The total weight $W_\\text{total}$ acting at the c.g. must have the same moment as the two separate weights. The $g$ cancels, so masses can be used.",
+              "working": "The weight of the rod acts at its **midpoint**, 0.400 m from Q; the weight of the sphere acts at P, 0.800 m from Q. [B1]\n\nMoments about Q: $\\;(0.600 + 0.400)\\,g\\,\\bar{x} = 0.600\\,g\\,(0.400) + 0.400\\,g\\,(0.800)$ [M1]\n\n$$\\bar{x} = \\frac{0.240 + 0.320}{1.000} = 0.560\\ \\mathrm{m}$$ from Q. [A1]",
+              "trap": "Taking the c.g. of the rod and the c.g. of the sphere and averaging their positions. The result must be **weighted** by the weights.",
+              "takeaway": "Whenever you need the c.g. of a composite body, always take moments of each part's weight about one fixed point."
+            },
+            {
+              "label": "(b)",
+              "marks": 2,
+              "prompt": "The assembly is suspended freely from a thread attached at Q. Explain why it comes to rest with its centre of gravity vertically below Q.",
+              "finalAnswer": "Weight acts at the c.g.; moment about Q is zero only when the c.g. is directly below",
+              "analysis": "**\"Explain why\"**: use **moments about the suspension point**. The other force on the assembly is the tension, whose line of action passes through Q.",
+              "strategy": "The tension has **no moment** about Q, so the weight must have none either. The weight is a single force at the c.g.",
+              "working": "At rest, the **resultant torque about Q is zero**. The tension passes through Q, so only the weight could have a moment. [B1]\n\nThe weight acts at the **centre of gravity**, so its moment about Q is zero only if the c.g. is **vertically below Q** (the line of action of the weight then passes through Q). [B1]",
+              "trap": "Writing \"because gravity pulls it downwards\". That does not explain **why the c.g. is below the point**; the moment argument is needed.",
+              "takeaway": "Whenever a body hangs from a point, always argue \"no moment about the point, so the c.g. lies on the vertical through it\"."
+            },
+            {
+              "label": "(c)",
+              "marks": 1,
+              "prompt": "The assembly is laid on the smooth table again. Two forces, each of magnitude 5.00 N, act horizontally and at right angles to the rod, one at each end, in opposite directions. Calculate the torque of this couple.",
+              "finalAnswer": "$4.00\\ \\mathrm{N\\,m}$",
+              "analysis": "**\"each ... 5.00 N ... opposite directions ... one at each end\"**: equal, opposite, **separated by the length of the rod** (0.800 m): a **couple**.",
+              "strategy": "Torque $= F \\times$ perpendicular separation of the lines of action $= F \\times 0.800$.",
+              "working": "$$\\text{torque} = F\\,d = 5.00 \\times 0.800 = 4.00\\ \\mathrm{N\\,m}$$ [A1]",
+              "trap": "Multiplying by the distance from the c.g. to one end. The torque of a couple uses the **separation of the two forces**.",
+              "takeaway": "Whenever you see a couple, always use the perpendicular distance between the two lines of action."
+            },
+            {
+              "label": "(d)",
+              "marks": 2,
+              "prompt": "The assembly starts from rest. Explain why it rotates about its centre of gravity, not about its midpoint.",
+              "finalAnswer": "No resultant force, so the c.g. stays at rest; the couple makes it rotate about the c.g.",
+              "analysis": "**\"starts from rest\"**: zero initial velocity. **\"couple\"**: no resultant force. The centre of gravity is the point that behaves as if the whole mass were there.",
+              "strategy": "Link the **zero resultant force** to the c.g. not accelerating, so it stays at rest, then deduce that the rod turns about it.",
+              "working": "A couple has **no resultant force**, so the **centre of gravity does not accelerate** and remains at rest. [B1]\n\nThe couple's **torque makes the assembly rotate** about this stationary point, the centre of gravity (0.560 m from Q), not about the geometrical midpoint (0.400 m from Q). [B1]",
+              "trap": "Saying it rotates about the midpoint \"because the forces are at the ends\". The rod and sphere are **not symmetrical**; the stationary point is the c.g.",
+              "takeaway": "Whenever a free body is acted on by a couple alone, always say it rotates about its centre of gravity."
+            },
+            {
+              "label": "(e)",
+              "marks": 1,
+              "prompt": "The force at Q is now removed, leaving only the 5.00 N force at P. Describe the motion that results.",
+              "finalAnswer": "Non-zero resultant force: the c.g. accelerates and the assembly also rotates",
+              "analysis": "**\"only the force at P\"**: a **single** force, with a non-zero resultant, applied away from the c.g.",
+              "strategy": "A single force does both jobs: a resultant force (translation) and a moment about the c.g. (rotation).",
+              "working": "There is now a **resultant force**, so the centre of gravity **accelerates** (the assembly moves), and the force has a **moment about the c.g.**, so the assembly also **rotates**. [B1]",
+              "trap": "Saying it \"just rotates\" as for the couple. A single force produces **both** translation and rotation.",
+              "takeaway": "Whenever you compare a couple with a single force, always state: couple gives rotation only, single force gives translation and rotation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "QT 2.5",
+      "slug": "qt-2-5",
+      "title": "Two-support beams and pivoted rules (parallel forces)",
+      "skills": [
+        "Calc",
+        "Explain"
+      ],
+      "questionCount": 2,
+      "totalMarks": 13,
+      "format": {
+        "howToSpot": "\"uniform plank / beam / metre rule\", \"rests on supports at its ends\", \"balances on a pivot\", \"load hung from the rule\", \"forces at A and B\". Cues: a horizontal beam with downward loads and upward support forces.",
+        "recipe": [
+          "Draw every force: the **weight of a uniform beam at its midpoint**, each load, and an upward force at each support.",
+          "**Choose the pivot at an unknown support** so its force has no moment.",
+          "Measure **every distance from that chosen pivot** and write clockwise moments = anticlockwise moments.",
+          "Use the **vertical balance** (upward forces = downward forces) for the second support, and check it with moments about the other support."
+        ],
+        "seabPhrasing": [
+          "Taking **moments about** the support at A: **sum of clockwise moments = sum of anticlockwise moments**.",
+          "There is **no resultant force**, so the **upward forces equal the downward forces**."
+        ],
+        "quickTrapCheck": [
+          "Leaving out the **weight of the beam itself**.",
+          "Measuring some distances from the pivot and others from the end of the beam."
+        ]
+      },
+      "questions": [
+        {
+          "id": "2.5 Q1",
+          "shortLabel": "Q1",
+          "title": "A uniform metre rule on a pivot",
+          "marks": 8,
+          "tier": "Standard",
+          "stem": "A uniform metre rule of weight 1.20 N balances horizontally on a pivot placed at the 30.0 cm mark. The balance is achieved by a load P hung from the 0 cm mark.\n\n::: {.diagram id=\"ch02-qt23-q2\" width=\"62%\" caption=\"A uniform metre rule balanced on a pivot\"}\nWORKSHEET DIAGRAM. A horizontal metre rule drawn to scale 100 mm long (1 mm = 1 cm), as a thin rectangle 6 mm tall with tick marks every 10 cm and labels 0, 10 ... 100 below; a triangular pivot under the 30 cm mark (labelled 'pivot'); a thin string hanging from the 0 mark ending in a small box labelled P; a downward arrow at the 50 cm mark labelled '1.20 N'. Distance dimension arrows: from the pivot to the 0 mark labelled 30.0 cm; from the pivot to the 50 cm mark labelled 20.0 cm.\n:::",
+          "parts": [
+            {
+              "label": "(a)",
+              "marks": 1,
+              "prompt": "State where the weight of the uniform rule can be considered to act.",
+              "finalAnswer": "At the 50.0 cm mark (centre of gravity)",
+              "analysis": "**\"uniform\"**: the c.g. is at the **geometric centre**. **\"considered to act\"**: this is the meaning of centre of gravity.",
+              "strategy": "Name the point and the reason.",
+              "working": "At the **centre of gravity**, the **50.0 cm mark** (the midpoint of the uniform rule). [B1]",
+              "trap": "Placing the weight at the pivot. The weight acts at the c.g., which here is **20.0 cm from the pivot**.",
+              "takeaway": "Whenever a beam is uniform, always put its weight at the midpoint."
+            },
+            {
+              "label": "(b)",
+              "marks": 2,
+              "prompt": "Calculate the weight of P.",
+              "finalAnswer": "$0.800\\ \\mathrm{N}$",
+              "analysis": "**\"balances\"**: **no resultant moment** about the pivot. Distances: P is 30.0 cm from the pivot; the weight of the rule is 20.0 cm on the other side.",
+              "strategy": "Take moments about the **pivot**: the unknown pivot force drops out. P's moment is on one side, the rule's weight on the other.",
+              "working": "Taking moments about the pivot (clockwise = anticlockwise):\n\n$$P \\times 30.0 = 1.20 \\times 20.0$$ [M1]\n\n$$P = 0.800\\ \\mathrm{N}$$ [A1]",
+              "trap": "Using the distances from the **end of the rule** (50.0 cm for the weight) instead of from the pivot.",
+              "takeaway": "Whenever a beam balances, always measure every distance from the pivot you choose, and pick the pivot with an unknown force on it."
+            },
+            {
+              "label": "(c)",
+              "marks": 1,
+              "prompt": "Calculate the force exerted by the pivot on the rule.",
+              "finalAnswer": "$2.00\\ \\mathrm{N}$ upwards",
+              "analysis": "**\"force exerted by the pivot\"**: use **no resultant force** (vertical balance).",
+              "strategy": "The rule is in translational equilibrium: the upward pivot force equals the sum of the two downward forces.",
+              "working": "$R = P + 1.20 = 2.00\\ \\mathrm{N}$ **upwards** (no resultant force). [A1]",
+              "trap": "Giving only the weight of the rule or only the load. The pivot supports **both**.",
+              "takeaway": "Whenever a body balances on a single support, always add every downward force to find the support force."
+            },
+            {
+              "label": "(d)",
+              "marks": 2,
+              "prompt": "The load P is moved to the 10.0 cm mark. A second load of weight 0.500 N is hung from the rule, to the left of the pivot, to restore the balance. Determine the position of the second load, in cm from the 0 end.",
+              "finalAnswer": "14.0 cm mark (16.0 cm from the pivot)",
+              "analysis": "**\"restore the balance\"**: again no resultant moment about the pivot. P is now 20.0 cm from the pivot, **left**; the rule's weight is 20.0 cm **right**.",
+              "strategy": "Left-hand moments: $0.800(20.0) + 0.500\\,d$; right-hand moment: $1.20(20.0)$. Solve for $d$, then convert to the scale reading.",
+              "working": "Taking moments about the pivot:\n\n$$0.800\\times20.0 + 0.500\\,d = 1.20\\times20.0$$ [M1]\n\n$$d = \\frac{24.0 - 16.0}{0.500} = 16.0\\ \\mathrm{cm}$$ to the left of the pivot, that is at the $30.0 - 16.0 = 14.0$ cm mark. [A1]",
+              "trap": "Forgetting that the first load now has a moment on the **same side** as the second load; both must be on the same side of the equation.",
+              "takeaway": "Whenever there are several loads, always sort them into clockwise and anticlockwise about the pivot before writing the equation."
+            },
+            {
+              "label": "(e)",
+              "marks": 2,
+              "prompt": "In the original arrangement, take moments about the 0 cm end to show that the force exerted by the pivot is 2.00 N.",
+              "finalAnswer": "$R(30.0) = 1.20(50.0)$, so $R = 2.00$ N",
+              "analysis": "**\"take moments about the 0 cm end\"**: a different pivot point; the load P now has **zero moment** (its line of action passes through the point). **\"show that\"**: the working must reach 2.00 N.",
+              "strategy": "The principle of moments works about **any** point if the body is in equilibrium. The pivot force $R$ acts 30.0 cm from the 0 mark and the weight of the rule 50.0 cm from it.",
+              "working": "About the 0 cm end the load P has **no moment** (its line of action passes through the point), so:\n\n$$R \\times 30.0 = 1.20 \\times 50.0$$ [M1]\n\n$$R = \\frac{60.0}{30.0} = 2.00\\ \\mathrm{N}$$ (shown, agreeing with part (c)). [A1]",
+              "trap": "Including the moment of P about the 0 cm end. A force acting **at** the chosen point has no moment about it.",
+              "takeaway": "Whenever a different pivot is chosen, always cross out the forces whose lines of action pass through it and check the result against the force balance."
+            }
+          ]
+        },
+        {
+          "id": "2.5 Q2",
+          "shortLabel": "Q2",
+          "title": "A plank over a stream",
+          "marks": 5,
+          "tier": "Foundation",
+          "stem": "A uniform plank AB of length 4.00 m and weight 200 N rests on supports at its ends A and B. A person of weight 600 N stands on the plank 1.00 m from A.\n\n::: {.diagram id=\"ch02-qt25-q1\" width=\"56%\" caption=\"A person standing on a plank supported at both ends\"}\nWORKSHEET DIAGRAM. A horizontal plank AB drawn as a thin rectangle 80 mm long (20 mm per metre), A at the left end and B at the right end (labelled below), each end resting on a triangular support. A person drawn as a simple stick figure standing on the plank 20 mm from A, with a downward arrow labelled 600 N at the feet. A downward arrow at the plank's midpoint labelled 200 N. Dimension lines: '1.00 m' from A to the person, '4.00 m' for the whole plank. No support-force arrows.\n:::",
+          "parts": [
+            {
+              "label": "(a)",
+              "marks": 2,
+              "prompt": "Calculate the upward force $R_\\mathrm{B}$ exerted by the support at B.",
+              "finalAnswer": "$250\\ \\mathrm{N}$",
+              "analysis": "**\"uniform plank\"**: its weight acts at the **midpoint**, 2.00 m from A. **\"force at B\"**: take moments about **A**, which removes the unknown force at A.",
+              "strategy": "About A, the upward force at B has a moment opposing the moments of the plank's weight and the person's weight.",
+              "working": "Moments about A:\n\n$$R_\\mathrm{B}\\times4.00 = 200\\times2.00 + 600\\times1.00$$ [M1]\n\n$$R_\\mathrm{B} = \\frac{1000}{4.00} = 250\\ \\mathrm{N}$$ [A1]",
+              "trap": "Forgetting the weight of the plank (200 N), which is the most common slip when the plank is \"uniform\" but its weight seems unimportant.",
+              "takeaway": "Whenever a beam is uniform, always include its own weight at the midpoint in the moments equation."
+            },
+            {
+              "label": "(b)",
+              "marks": 1,
+              "prompt": "Calculate the upward force $R_\\mathrm{A}$ exerted by the support at A.",
+              "finalAnswer": "$550\\ \\mathrm{N}$",
+              "analysis": "**\"force at A\"**: use the **vertical force balance**, now that $R_\\mathrm{B}$ is known.",
+              "strategy": "Upward forces equal downward forces: $R_\\mathrm{A} + R_\\mathrm{B} = 200 + 600$.",
+              "working": "$R_\\mathrm{A} = 800 - 250 = 550\\ \\mathrm{N}$ [A1]",
+              "trap": "Splitting the total load equally between the supports (400 N each) even though the person stands closer to A.",
+              "takeaway": "Whenever one support force is found by moments, always find the other from the force balance."
+            },
+            {
+              "label": "(c)",
+              "marks": 2,
+              "prompt": "The person walks along the plank until the forces at A and B are equal. Calculate the distance of the person from A.",
+              "finalAnswer": "$2.00\\ \\mathrm{m}$",
+              "analysis": "**\"forces ... equal\"**: each support carries half of the 800 N, so $R_\\mathrm{A} = R_\\mathrm{B} = 400\\ \\mathrm{N}$. The unknown is now the **position** of the person.",
+              "strategy": "Moments about A again, with $R_\\mathrm{B} = 400\\ \\mathrm{N}$ and the person at distance $x$.",
+              "working": "$$400\\times4.00 = 200\\times2.00 + 600\\,x$$ [M1]\n\n$$x = \\frac{1600 - 400}{600} = 2.00\\ \\mathrm{m}$$ [A1]",
+              "trap": "Writing \"the middle of the plank\" without a calculation; the answer is right because the person's weight then acts at the same point as the plank's weight. The mark is for the working.",
+              "takeaway": "Whenever the unknown is a position, always treat it as the distance $x$ in the moments equation and solve for it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "QT 2.6",
+      "slug": "qt-2-6",
+      "title": "Point equilibrium: hanging cables and inclined planes",
+      "skills": [
+        "Calc",
+        "Graph"
+      ],
+      "questionCount": 2,
+      "totalMarks": 12,
+      "format": {
+        "howToSpot": "\"hangs at rest from two cables\", \"cables make angles of ... with the horizontal\", \"draw a closed vector triangle\", \"calculate the tension in each cable\", \"greatest mass\", \"block at rest on a slope\". Cues: a junction with three forces meeting at a point.",
+        "recipe": [
+          "Draw the free-body diagram at the junction and mark each angle **from the horizontal or the vertical exactly as given**.",
+          "Either draw the three forces **tip to tail** as a **closed triangle** (sine or cosine rule), or resolve: $\\sum F_x = 0$ and $\\sum F_y = 0$.",
+          "For two unknown tensions, **eliminate one** from the horizontal equation, then substitute into the vertical equation, carrying **4 s.f.**",
+          "The **steeper cable** (larger angle to the horizontal, smaller $\\cos\\theta$) carries the **larger tension**, so it **breaks first**: scale the load from its limit."
+        ],
+        "seabPhrasing": [
+          "The body is in **equilibrium**, so the **resultant force is zero** and the three forces form a **closed triangle**.",
+          "The **horizontal components are equal** and $\\cos55^\\circ < \\cos25^\\circ$, so the cable at the **larger angle** carries the **larger tension**."
+        ],
+        "quickTrapCheck": [
+          "Using sine where cosine is needed because the angle is measured from the **other** line.",
+          "Assuming equal tensions when the cables are at **different angles**."
+        ]
+      },
+      "questions": [
+        {
+          "id": "2.6 Q1",
+          "shortLabel": "Q1",
+          "title": "A sign held by two cables",
+          "marks": 4,
+          "tier": "Foundation",
+          "stem": "A sign of weight 20.0 N hangs at rest from two identical light cables. Each cable makes an angle of $35^\\circ$ with the horizontal.\n\n::: {.diagram id=\"ch02-qt24-q1\" width=\"40%\" caption=\"A sign supported by two cables\"}\nWORKSHEET DIAGRAM. A horizontal ceiling line (hatched) at the top, about 70 mm long; two cables from two ceiling points converging down to a junction point J at the centre, each making 35 degrees with the horizontal (so the cables slope downwards towards the centre, V shape); a small rectangular sign (14 x 8 mm) hanging below J from a short vertical line, labelled 'sign'. Angle arcs labelled 35° at each ceiling end (angle between cable and the ceiling line). No force arrows.\n:::",
+          "parts": [
+            {
+              "label": "(a)",
+              "marks": 2,
+              "spaceType": "grid",
+              "prompt": "Draw a closed vector triangle for the three forces acting at the junction J of the cables and the sign. Label each side and show the direction of each force with an arrow. (The triangle need not be drawn to scale.)",
+              "finalAnswer": "Closed triangle: $W$ vertical (20.0 N), $T$ and $T$ at $35^\\circ$ to the horizontal, arrows tip to tail",
+              "analysis": "**\"closed vector triangle\"**: the arrows must run **tip to tail** round the triangle. **\"three forces at J\"**: weight (down) and two equal tensions.",
+              "strategy": "Start with the known force: $W$ drawn **vertically**. The tensions are equal, so the triangle is isosceles with the two equal sides each at $35^\\circ$ to the horizontal.",
+              "working": "::: {.diagram id=\"ch02-qt24-q1-ans\" width=\"30%\" caption=\"Closed vector triangle for the forces at J\"}\nANSWER-KEY DIAGRAM. A closed isosceles triangle with a horizontal base? No: the weight W drawn as a vertical arrow pointing downwards on the right (length 24 mm), labelled W = 20.0 N; from its tip an arrow T pointing up-left at 35 degrees above the horizontal (so it goes up and to the left) labelled T; then the second arrow T from the end of the first returning to the start of W, pointing up-right... forming a closed triangle with all arrowheads running continuously round it. Angles 35 degrees marked at the two lower corners relative to horizontal dashed lines. Labels T, T, W.\n:::\n\nThe three forces drawn **tip to tail** form a **closed triangle**, with arrows running continuously round it and sides labelled $W$, $T$, $T$. [B1]\n\n$W$ is **vertical**, and the two $T$ sides are **equal in length** and at $35^\\circ$ to the horizontal. [B1]",
+              "trap": "Drawing the arrows **tail to tail** (as at the point), or leaving the triangle open. A closed triangle needs arrows that follow one another round it.",
+              "takeaway": "Whenever three forces are in equilibrium, always draw them tip to tail so the triangle closes with continuous arrows."
+            },
+            {
+              "label": "(b)",
+              "marks": 2,
+              "prompt": "Calculate the tension in each cable.",
+              "finalAnswer": "$17.4\\ \\mathrm{N}$",
+              "analysis": "**\"each cable\"**: by symmetry the two tensions are equal. The angle is measured from the **horizontal**, so each tension's **vertical** component is $T\\sin35^\\circ$.",
+              "strategy": "Vertical balance: two upward components support the weight.",
+              "working": "Resolving vertically: $\\;2T\\sin35^\\circ = W = 20.0$ [M1]\n\n$$T = \\frac{20.0}{2\\sin35^\\circ\\,} = 17.4\\ \\mathrm{N}$$ [A1]",
+              "trap": "Using $\\cos35^\\circ$ (angle taken from the vertical). Here the angle is to the **horizontal**, so the vertical component is the **sine**.",
+              "takeaway": "Whenever the angle is measured from the horizontal, always use sine for the vertical component and cosine for the horizontal."
+            }
+          ]
+        },
+        {
+          "id": "2.6 Q2",
+          "shortLabel": "Q2",
+          "title": "A traffic light on two cables",
+          "marks": 8,
+          "tier": "Standard",
+          "stem": "A traffic light of mass 6.00 kg hangs at rest from two light cables. The cables make angles of $25^\\circ$ and $55^\\circ$ with the horizontal, as shown. The tensions are $T_1$ and $T_2$.\n\n::: {.diagram id=\"ch02-qt24-q2\" width=\"52%\" caption=\"A traffic light supported by two cables at different angles\"}\nWORKSHEET DIAGRAM. Two vertical hatched wall/pole bars at left and right, about 80 mm apart, each with a point at the top: left point higher? Use: cable 1 from the left support rising up and to the left from the junction J at 25 degrees above the horizontal, cable 2 rising up and to the right from J at 55 degrees above the horizontal; the supports are at the cable ends on a horizontal hatched beam above. A small box (traffic light, 10 x 14 mm, labelled 'traffic light') hanging below J. Labels T1 (left cable), T2 (right cable); angle arcs 25° (between left cable and horizontal dashed line at J) and 55° (between right cable and horizontal dashed line at J). No force arrows.\n:::",
+          "parts": [
+            {
+              "label": "(a)",
+              "marks": 2,
+              "prompt": "Write down two equations, one for the horizontal direction and one for the vertical direction, that must be satisfied by $T_1$, $T_2$ and the weight $W$.",
+              "finalAnswer": "$T_1\\cos25^\\circ = T_2\\cos55^\\circ$; $T_1\\sin25^\\circ + T_2\\sin55^\\circ = W$",
+              "analysis": "**\"two equations\"**: one per direction. **\"in equilibrium\"**: both resultants zero. The angles are from the **horizontal**.",
+              "strategy": "Resolve each tension: horizontal $T\\cos\\theta$, vertical $T\\sin\\theta$. The weight has only a vertical component.",
+              "working": "Horizontal: $\\;T_1\\cos25^\\circ = T_2\\cos55^\\circ$ [B1]\n\nVertical: $\\;T_1\\sin25^\\circ + T_2\\sin55^\\circ = W = mg$ [B1]",
+              "trap": "Writing $T_1 = T_2$ \"by symmetry\". The cables are at different angles, so the tensions differ.",
+              "takeaway": "Whenever the cables are at different angles, always write separate horizontal and vertical balance equations."
+            },
+            {
+              "label": "(b)",
+              "marks": 3,
+              "prompt": "Calculate $T_1$ and $T_2$.",
+              "finalAnswer": "$T_1 = 34.3\\ \\mathrm{N}$, $T_2 = 54.2\\ \\mathrm{N}$",
+              "analysis": "**\"Calculate $T_1$ and $T_2$\"**: two unknowns, two equations from (a). Carry at least 4 s.f. through the working.",
+              "strategy": "Eliminate one tension: from the horizontal equation $T_2 = T_1\\cos25^\\circ/\\cos55^\\circ$, then substitute into the vertical equation.",
+              "working": "$W = 6.00 \\times 9.81 = 58.86\\ \\mathrm{N}$\n\n$$T_2 = T_1\\frac{\\cos25^\\circ\\,}{\\cos55^\\circ\\,} \\;\\Rightarrow\\; T_1\\left(\\sin25^\\circ + \\cos25^\\circ\\tan55^\\circ\\right) = 58.86$$ [M1]\n\n$$T_1 = \\frac{58.86}{0.4226 + 1.2943} = 34.3\\ \\mathrm{N}$$ [A1]\n\n$$T_2 = 34.28 \\times \\frac{0.9063}{0.5736} = 54.2\\ \\mathrm{N}$$ [A1]",
+              "trap": "Substituting before converting the mass to a weight, or rounding $T_1$ early; a rounded $T_1$ changes the third significant figure of $T_2$.",
+              "takeaway": "Whenever two unknown tensions share equations, always eliminate one using the horizontal balance and keep four significant figures until the end."
+            },
+            {
+              "label": "(c)",
+              "marks": 1,
+              "prompt": "State, with a reason, which cable carries the larger tension.",
+              "finalAnswer": "The $55^\\circ$ cable: equal horizontal components, and the steeper cable has the smaller cosine",
+              "analysis": "**\"with a reason\"**: use the **horizontal balance**: the horizontal components are equal.",
+              "strategy": "$T_1\\cos25^\\circ = T_2\\cos55^\\circ$, so the cable with the smaller cosine (larger angle) must have the larger tension.",
+              "working": "The **horizontal components are equal** and $\\cos55^\\circ < \\cos25^\\circ$, so the **steeper ($55^\\circ$) cable**, $T_2$, carries the larger tension. [B1]",
+              "trap": "Assuming the cable \"taking more of the weight\" is the flatter one. The vertical components carry the weight; the steeper cable has the larger vertical component **and** the larger tension.",
+              "takeaway": "Whenever horizontal components must be equal, always say the cable at the larger angle to the horizontal has the larger tension."
+            },
+            {
+              "label": "(d)",
+              "marks": 2,
+              "prompt": "Each cable breaks when its tension reaches 80.0 N. Calculate the greatest mass of traffic light that the arrangement can support.",
+              "finalAnswer": "$8.86\\ \\mathrm{kg}$",
+              "analysis": "**\"greatest mass\"**: the cable with the larger tension, $T_2$, breaks first. The tensions are **proportional to the weight** for fixed angles.",
+              "strategy": "Scale: $T_2/W$ is fixed by the geometry. Set $T_2 = 80.0\\ \\mathrm{N}$.",
+              "working": "$T_2/W = 54.17/58.86 = 0.9203$, so $W_\\text{max} = 80.0/0.9203 = 86.93\\ \\mathrm{N}$ [M1]\n\n$$m_\\text{max} = \\frac{86.93}{9.81} = 8.86\\ \\mathrm{kg}$$ [A1]",
+              "trap": "Using $T_1$ (34.3 N) or setting the weight equal to 80.0 N. The **larger** tension reaches 80.0 N first, and the weight is **more** than either tension.",
+              "takeaway": "Whenever a limit is set on a tension, always apply it to the larger tension and scale the weight in proportion."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "QT 2.7",
+      "slug": "qt-2-7",
+      "title": "Hinged rods, booms and three-force concurrency",
+      "skills": [
+        "Derive",
+        "Calc",
+        "Data"
+      ],
+      "questionCount": 2,
+      "totalMarks": 19,
+      "format": {
+        "howToSpot": "\"hinged to a wall\", \"held horizontal by a string / cable / spring\", \"determine the magnitude **and direction** of the force exerted by the hinge\", \"show that the lines of action meet at a point\", \"plot ... gradient\". Cues: a rod or boom at a hinge with a cable at an angle, a table of tension against angle.",
+        "recipe": [
+          "Draw the weights (uniform rod at its midpoint), the tension along the string and the hinge force.",
+          "**Take moments about the hinge** to find the tension first: $T L \\sin\\theta = \\sum W d$.",
+          "Resolve to find $R_x$ and $R_y$, then give **magnitude** $\\sqrt{R_x^{2} + R_y^{2}}$ **and the angle from the horizontal** $\\tan^{-1}(R_y/R_x)$.",
+          "Check the direction with the **three-force concurrency**: the hinge force passes through the point $P$ where the lines of action of the other two forces meet.",
+          "For data, rearrange the moments equation into **$y = mx + c$** (for example $T$ against $1/\\sin\\theta$), identify the gradient, and read it with a **large triangle** on the line of best fit."
+        ],
+        "seabPhrasing": [
+          "For **zero resultant torque** the **lines of action** of the three forces must **meet at a point**.",
+          "The graph is a **straight line through the origin**, so $T$ is **directly proportional** to $1/\\sin\\theta$ and the **gradient** equals $\\tfrac{1}{2}W_{\\mathrm{b}} + W_{\\mathrm{L}}$."
+        ],
+        "quickTrapCheck": [
+          "Giving the hinge force **without a direction**.",
+          "Using $T\\cos\\theta$, or the full length of the rod, as the perpendicular distance for the string."
+        ]
+      },
+      "questions": [
+        {
+          "id": "2.7 Q1",
+          "shortLabel": "Q1",
+          "title": "A rod hinged to a wall",
+          "marks": 9,
+          "tier": "Challenge",
+          "stem": "A non-uniform rod AB of length 1.20 m and weight 30.0 N is hinged to a vertical wall at A. Its centre of gravity is 0.80 m from A. A light string connects B to a point C on the wall, directly above A. The rod is horizontal and the string makes an angle of $40^\\circ$ with the rod. The hinge exerts a force $R$ on the rod.\n\n::: {.diagram id=\"ch02-qt24-q3\" width=\"54%\" caption=\"A rod held horizontal by a string\"}\nWORKSHEET DIAGRAM. Wall on the left as a vertical hatched line (about 60 mm tall); hinge A on the wall near the bottom (small circle, labelled A); rod AB horizontal to the right, 1.20 m drawn as 72 mm (60 mm per metre), thick navy, B at the right end labelled B; the c.g. marked with a dot at 48 mm from A (0.80 m) labelled 'c.g.'; a string from B up and to the left to a point C on the wall about 60 mm above A (string at 40 degrees to the rod; C labelled C at height 1.2 x tan40 = 1.007 m => 60 mm); angle arc 40° at B between the rod and the string; dimension lines '0.80 m' from A to the c.g. and '1.20 m' from A to B. A downward arrow at the c.g. labelled W = 30.0 N. No other forces drawn.\n:::",
+          "parts": [
+            {
+              "label": "(a)",
+              "marks": 2,
+              "prompt": "Name the three forces that act on the rod. Explain why their lines of action must meet at a single point.",
+              "finalAnswer": "Weight (at c.g.), tension in the string, force by the hinge; otherwise there would be a resultant torque",
+              "analysis": "**\"three forces\"**: weight, tension, hinge force. **\"must meet at a single point\"**: link to **rotational equilibrium**, using moments about the point where two of the lines cross.",
+              "strategy": "Take moments about the intersection of the lines of action of two forces: those two forces have no moment about it, so the third must have none either, which requires its line to pass through the same point.",
+              "working": "The three forces are the **weight $W$** (at the c.g.), the **tension $T$** in the string and the **force $R$ by the hinge**. [B1]\n\nAbout the point where the lines of action of two of the forces meet, those two forces have **zero moment**; for **zero resultant torque** the third force must also have zero moment, so its line of action must **pass through the same point**. [B1]",
+              "trap": "Saying \"all three forces are equal\", or leaving out the hinge force. The hinge force is the **unknown** force whose direction this argument finds.",
+              "takeaway": "Whenever three non-parallel forces keep a body in equilibrium, always say their lines of action meet at a point, and use it to find the direction of the unknown force."
+            },
+            {
+              "label": "(b)",
+              "marks": 3,
+              "spaceType": "grid",
+              "prompt": "The lines of action of $W$ and $T$ meet at a point P. Show that the hinge force acts at an angle of about $23^\\circ$ above the horizontal.",
+              "finalAnswer": "P is $0.336$ m above the rod; $\\tan\\varphi = 0.336/0.80$, so $\\varphi = 22.8^\\circ$",
+              "analysis": "**\"Show that ... about $23^\\circ$\"**: a **geometry** argument. The line of $W$ is vertical through the c.g.; the line of $T$ runs along the string from B at $40^\\circ$ to the rod.",
+              "strategy": "Find where the vertical through the c.g. meets the string line (horizontal distance from B: $1.20 - 0.80 = 0.40$ m). Then the line of $R$ runs from A to P.",
+              "working": "::: {.diagram id=\"ch02-qt24-q3-ans\" width=\"54%\" caption=\"Lines of action meeting at P, and the closed vector triangle\"}\nANSWER-KEY DIAGRAM. Same wall, hinge, rod, string as ch02-qt24-q3, plus: a dashed vertical line from the c.g. upwards, meeting the string at point P (marked with a dot, labelled P, 20 mm above the rod i.e. 0.336 m); a dashed accent line from A to P labelled R with an arrow at the P end... plus angle arc phi (22.8 degrees) at A between the rod and AP; a dimension '0.336 m' for the vertical from the rod to P and '0.80 m' horizontal. Additionally, a small second panel to the right showing the closed force triangle: W (30.0 N) vertical down, T up-left at 40 degrees above horizontal, R, with all arrowheads continuous, labelled W, T, R.\n:::\n\nThe vertical through the c.g. meets the string line at P. Horizontal distance from B to this vertical $= 1.20 - 0.80 = 0.40$ m, so $\\;$ [B1]\n\n$$\\text{height of P above the rod} = 0.40\\tan40^\\circ = 0.336\\ \\mathrm{m}$$ [M1]\n\nThe hinge force passes through A and P, so\n\n$$\\tan\\varphi = \\frac{0.3356}{0.80} \\;\\Rightarrow\\; \\varphi = 22.8^\\circ \\approx 23^\\circ \\text{ above the horizontal (away from the wall).}$$ [A1]",
+              "trap": "Measuring the height of P from the **wall end** with 0.80 m instead of the 0.40 m from B, giving $0.671$ m and $\\varphi = 40.0^\\circ$; or putting the vertical through the **midpoint** of the rod (the rod is non-uniform).",
+              "takeaway": "Whenever you find a hinge force direction by concurrency, always locate P from the two known lines first, then join the hinge to P."
+            },
+            {
+              "label": "(c)",
+              "marks": 2,
+              "prompt": "Calculate the tension $T$ in the string.",
+              "finalAnswer": "$31.1\\ \\mathrm{N}$",
+              "analysis": "**\"Calculate the tension\"**: take moments about the **hinge A**, which removes the unknown $R$. The perpendicular distance from A to the string's line of action is $1.20\\sin40^\\circ$.",
+              "strategy": "Moments about A: the vertical component $T\\sin40^\\circ$ acts at B (1.20 m away); $W$ acts 0.80 m away on the other side.",
+              "working": "$$T\\sin40^\\circ \\times 1.20 = 30.0 \\times 0.80$$ [M1]\n\n$$T = \\frac{24.0}{1.20\\sin40^\\circ\\,} = 31.1\\ \\mathrm{N}$$ [A1]",
+              "trap": "Using $T\\cos40^\\circ$ or the full tension at a perpendicular distance of 1.20 m. The perpendicular distance to the line of the string is $1.20\\sin40^\\circ$.",
+              "takeaway": "Whenever one force is at an angle, always use its component perpendicular to the arm or the perpendicular distance, never both."
+            },
+            {
+              "label": "(d)",
+              "marks": 2,
+              "prompt": "Hence, using a closed vector triangle or by resolving, determine the magnitude of $R$.",
+              "finalAnswer": "$25.8\\ \\mathrm{N}$",
+              "analysis": "**\"Hence\"**: use $T$ from (c). **\"magnitude of $R$\"**: the hinge force has horizontal and vertical components.",
+              "strategy": "Resolve: horizontally $R_x = T\\cos40^\\circ$ (away from the wall); vertically $R_y = W - T\\sin40^\\circ$. Then Pythagoras. The direction should match (b).",
+              "working": "$R_x = T\\cos40^\\circ = 23.84\\ \\mathrm{N}, \\quad R_y = W - T\\sin40^\\circ = 30.0 - 20.00 = 10.00\\ \\mathrm{N}$ [M1]\n\n$$R = \\sqrt{23.84^{2} + 10.00^{2}} = 25.8\\ \\mathrm{N}, \\qquad \\tan\\varphi = \\frac{10.00}{23.84} \\Rightarrow \\varphi = 22.8^\\circ$$ [A1]\n\nThe direction agrees with part (b), which is a useful check.",
+              "trap": "Giving $R_y = W + T\\sin40^\\circ$. The string pulls **up**, so it reduces the vertical force that the hinge must supply.",
+              "takeaway": "Whenever the hinge force is asked, always give magnitude **and** direction, and check the direction against the concurrency argument."
+            }
+          ]
+        },
+        {
+          "id": "2.7 Q2",
+          "shortLabel": "Q2",
+          "title": "Investigating a hinged boom",
+          "marks": 10,
+          "tier": "Challenge",
+          "stem": "A uniform boom of weight $W_\\mathrm{b} = 40.0\\ \\mathrm{N}$ and length $L$ is hinged to a vertical wall and held horizontal by a light cable fixed to its free end B. A load of weight $W_\\mathrm{L}$ hangs from B. The cable makes an angle $\\theta$ with the boom. A student changes $\\theta$ by moving the point where the cable is fixed to the wall, and measures the tension $T$ in the cable with a force sensor.\n\n::: {.diagram id=\"ch02-qt25-q3\" width=\"50%\" caption=\"A hinged boom, cable and load\"}\nWORKSHEET DIAGRAM. Vertical hatched wall on the left, about 55 mm tall; hinge at the bottom of the wall (small circle, labelled 'hinge'); boom horizontal, 75 mm long, thick navy, free end B labelled B; a cable from B up and to the left to a point on the wall about 40 mm above the hinge, labelled 'cable'; angle arc theta at B between the boom and the cable; a thin vertical line from B down to a small box labelled 'load'. Dimension line labelled L along the boom. A dot at the boom midpoint labelled 'c.g.'. No force arrows.\n:::\n\n\n| $\\theta$ / $^\\circ$ | $T$ / N | $1/\\sin\\theta$ |\n|---|---|---|\n| 20 | 147 | 2.92 |\n| 30 | 99 | 2.00 |\n| 40 | 78 |  |\n| 50 | 65 | 1.31 |\n| 60 | 58 | 1.15 |\n| 70 | 53 |  |\n\nThe graph shows $T$ plotted against $1/\\sin\\theta$, with the line of best fit.\n\n::: {.diagram id=\"ch02-qt25-q3-graph\" width=\"50%\" caption=\"Tension against 1 over sine theta, with the line of best fit\"}\nWORKSHEET DIAGRAM (graph, no construction). About 105 mm x 72 mm on light graph-paper grid. x axis '1/sin(theta)' from 0 to 3.2 (major 0.8, minor 0.2), y axis 'T / N' from 0 to 160 (major 40, minor 10). Six navy crosses at the (1/sin theta, T) data points (computed in make_figs). A thin straight line of best fit.\nMUST NOT SHOW: gradient triangle.\n:::",
+          "parts": [
+            {
+              "label": "(a)",
+              "marks": 3,
+              "prompt": "By taking moments about the hinge, show that $T = \\dfrac{\\tfrac{1}{2}W_\\mathrm{b} + W_\\mathrm{L}}{\\sin\\theta}$.",
+              "finalAnswer": "Moments about the hinge: $T\\sin\\theta\\,L = W_\\mathrm{b}\\tfrac{L}{2} + W_\\mathrm{L}L$",
+              "analysis": "**\"Show that\"**: the result is printed; the marks are for the working. **\"uniform boom\"**: its weight acts at $L/2$. **\"moments about the hinge\"**: the hinge force has no moment. The cable is at $\\theta$ to the boom, so its perpendicular distance is $L\\sin\\theta$.",
+              "strategy": "Clockwise (weights) = anticlockwise (cable): write each moment with its perpendicular distance, then cancel $L$ and rearrange to make $T$ the subject.",
+              "working": "Weight of the boom acts at its midpoint ($L/2$ from the hinge); the load acts at B ($L$ from the hinge); the cable force has perpendicular distance $L\\sin\\theta$ from the hinge. [B1]\n\nMoments about the hinge: $\\;T\\,(L\\sin\\theta) = W_\\mathrm{b}\\dfrac{L}{2} + W_\\mathrm{L}\\,L$ [M1]\n\nCancelling $L$: $\\;T = \\dfrac{\\tfrac{1}{2}W_\\mathrm{b} + W_\\mathrm{L}}{\\sin\\theta}$ (shown). [A1]",
+              "trap": "Using $T\\cos\\theta$ or using the length $L$ as the perpendicular distance for the cable. The perpendicular distance from the hinge to the line of the cable is $L\\sin\\theta$.",
+              "takeaway": "Whenever you are asked to show a formula from moments, always list the force, its perpendicular distance and its sense for every term before equating them."
+            },
+            {
+              "label": "(b)",
+              "marks": 2,
+              "prompt": "Calculate the missing values of $1/\\sin\\theta$ in the table for $\\theta = 40^\\circ$ and $\\theta = 70^\\circ$.",
+              "finalAnswer": "$1.56$ and $1.06$",
+              "analysis": "**\"missing values\"**: two entries in the third column. Use the values already in the table (to 2 d.p.) as a guide to the precision.",
+              "strategy": "$1/\\sin40^\\circ$ and $1/\\sin70^\\circ$ with a calculator in **degree mode**; give 2 d.p. to match the column.",
+              "working": "$\\dfrac{1}{\\sin40^\\circ\\,} = 1.56$ [B1]\n\n$\\dfrac{1}{\\sin70^\\circ\\,} = 1.06$ [B1]",
+              "trap": "Calculating in radian mode, or giving $\\sin\\theta$ instead of $1/\\sin\\theta$.",
+              "takeaway": "Whenever a table column needs filling, always match the decimal places of the entries already there."
+            },
+            {
+              "label": "(c)",
+              "marks": 1,
+              "prompt": "Explain why a graph of $T$ against $1/\\sin\\theta$ should be a straight line through the origin.",
+              "finalAnswer": "$T = C\\times(1/\\sin\\theta)$ with $C$ constant",
+              "analysis": "**\"straight line through the origin\"**: compare with $y = mx$. **\"Explain why\"**: use the equation from (a).",
+              "strategy": "Write the equation of (a) as $T = C\\left(\\dfrac{1}{\\sin\\theta}\\right)$ with $C = \\tfrac{1}{2}W_\\mathrm{b} + W_\\mathrm{L}$, which does not change as $\\theta$ changes.",
+              "working": "From (a), $T = C\\times\\dfrac{1}{\\sin\\theta}$ where $C = \\tfrac{1}{2}W_\\mathrm{b} + W_\\mathrm{L}$ is **constant**, so $T$ is **directly proportional** to $1/\\sin\\theta$, of the form $y = mx$. [B1]",
+              "trap": "Quoting \"$y = mx + c$\" without identifying $m$ and $c$ in terms of the symbols; the mark needs $C$ identified as a **constant**.",
+              "takeaway": "Whenever you linearise, always match the equation to $y = mx + c$ and say what the gradient and intercept are."
+            },
+            {
+              "label": "(d)",
+              "marks": 2,
+              "spaceType": "none",
+              "prompt": "Use the line of best fit to determine the gradient of the graph.",
+              "finalAnswer": "$50\\ \\mathrm{N}$ (accept 48 to 52 N)",
+              "analysis": "**\"line of best fit\"**: use the **line**, not the data points. **\"gradient\"**: a **large** triangle, with the units of $T$ (N), since $1/\\sin\\theta$ has no unit.",
+              "strategy": "Read two points far apart on the line, for example at $1/\\sin\\theta = 0.80$ and $2.40$.",
+              "working": "::: {.diagram id=\"ch02-qt25-q3-ans\" width=\"50%\" caption=\"Gradient triangle on the line of best fit\"}\nANSWER-KEY DIAGRAM. Same graph as ch02-qt25-q3-graph, with a dashed accent-coloured gradient triangle on the best-fit line: horizontal side from (0.80, 39.7) to (2.40, 39.7), vertical side from (2.40, 39.7) to (2.40, 120.2); labels 'delta x = 1.60' and 'delta T = 80.5 N'.\n:::\n\nPoints on the line: $(0.80,\\ 39.7\\ \\mathrm{N})$ and $(2.40,\\ 120.2\\ \\mathrm{N})$ (large triangle). [M1]\n\n$$\\text{gradient} = \\frac{120.2 - 39.7}{2.40 - 0.80} = 50\\ \\mathrm{N}\\ (50.3\\ \\mathrm{N})$$ [A1]",
+              "trap": "Using the first and last **data points** instead of points on the line, or leaving off the unit (N).",
+              "takeaway": "Whenever a gradient is requested, always take two points on the line of best fit that are far apart and quote the unit."
+            },
+            {
+              "label": "(e)",
+              "marks": 2,
+              "prompt": "Hence determine the weight $W_\\mathrm{L}$ of the load.",
+              "finalAnswer": "$30\\ \\mathrm{N}$ (accept 28 to 32 N)",
+              "analysis": "**\"Hence\"**: use the gradient from (d). The gradient is $C = \\tfrac{1}{2}W_\\mathrm{b} + W_\\mathrm{L}$ and $W_\\mathrm{b} = 40.0\\ \\mathrm{N}$ is given.",
+              "strategy": "Match: gradient $= \\tfrac{1}{2}W_\\mathrm{b} + W_\\mathrm{L}$. Subtract $\\tfrac{1}{2}W_\\mathrm{b} = 20.0\\ \\mathrm{N}$.",
+              "working": "$$\\text{gradient} = \\tfrac{1}{2}W_\\mathrm{b} + W_\\mathrm{L} \\;\\Rightarrow\\; W_\\mathrm{L} = 50.3 - 20.0$$ [M1]\n\n$$W_\\mathrm{L} = 30\\ \\mathrm{N}$$ (30.3 N, quoted to 2 significant figures because the gradient is read from a graph). [A1]",
+              "trap": "Equating the gradient directly to $W_\\mathrm{L}$, forgetting the **half** of the boom's weight.",
+              "takeaway": "Whenever a gradient represents a sum of terms, always subtract the known terms to isolate the unknown."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "QT 2.8",
+      "slug": "qt-2-8",
+      "title": "Ladders leaning against a wall",
+      "skills": [
+        "Calc",
+        "Explain"
+      ],
+      "questionCount": 1,
+      "totalMarks": 8,
+      "format": {
+        "howToSpot": "\"ladder rests against a smooth vertical wall\", \"rough ground\", \"person stands on the ladder\", \"explain why the ground must be rough\", \"force exerted by the wall\", \"frictional force\". Cues: a ladder at an angle with a wall on one side and the ground on the other.",
+        "recipe": [
+          "Draw all forces: weight of the ladder at its midpoint, weight of the person, **smooth wall: a horizontal normal contact force $N_w$ only** (no friction), **rough ground: a vertical normal contact force $N_f$ and a horizontal frictional force $f$ towards the wall**.",
+          "**Take moments about the foot**: $N_w\\,L\\sin\\theta$ against each weight $\\times$ its distance along the ladder $\\times\\cos\\theta$.",
+          "**Vertical balance** gives $N_f$ (the sum of the weights).",
+          "**Horizontal balance** gives $f = N_w$. Never use a coefficient of friction."
+        ],
+        "seabPhrasing": [
+          "The wall is **smooth**, so the force from the wall is **horizontal**; the only other horizontal force is **friction** at the ground, so the ground must be **rough**.",
+          "Taking **moments about the foot** of the ladder removes the unknown forces at the ground."
+        ],
+        "quickTrapCheck": [
+          "Drawing **friction at the smooth wall**, or leaving out the person's weight.",
+          "Using $\\sin\\theta$ for the horizontal distances of the weights (it is $\\cos\\theta$ for the angle to the ground)."
+        ]
+      },
+      "questions": [
+        {
+          "id": "2.8 Q1",
+          "shortLabel": "Q1",
+          "title": "A ladder against a smooth wall",
+          "marks": 8,
+          "tier": "Standard",
+          "stem": "A uniform ladder of length 4.00 m and weight 150 N rests with its top against a smooth vertical wall and its foot on rough horizontal ground. The ladder makes an angle of $65.0^\\circ$ with the ground. A person of weight 700 N stands on the ladder at a distance of 3.00 m from its foot, measured along the ladder.\n\n::: {.diagram id=\"ch02-qt25-q2\" width=\"38%\" caption=\"A ladder leaning against a smooth wall\"}\nWORKSHEET DIAGRAM. Ground as a horizontal hatched line at the bottom (about 60 mm long); smooth vertical wall at the right, a vertical line (no hatching on the wall except lightly) about 70 mm tall; the ladder as a thick line from the foot on the ground at left (about 30 mm from the wall) up to the wall at the top right; angle arc 65.0° between the ladder and the ground at the foot; a stick figure standing on the ladder, about 3/4 of the way up, with a dot and the label 'person'; a dimension arrow along the ladder labelled '3.00 m' from the foot to the person and '4.00 m' for the full ladder. Labels 'smooth wall', 'rough ground'. No force arrows.\n:::",
+          "parts": [
+            {
+              "label": "(a)",
+              "marks": 2,
+              "spaceType": "none",
+              "prompt": "On the figure, draw and label all the forces acting on the ladder.",
+              "finalAnswer": "$W$, person's weight, wall normal $N_\\mathrm{w}$ (horizontal), floor normal $N_\\mathrm{f}$ (up), friction $f$ (horizontal, towards the wall)",
+              "analysis": "**\"all the forces acting on the ladder\"**: the ladder's own weight, the **person's** weight (a force **on** the ladder), the normal forces at the **wall** and at the **ground**, and **friction at the ground only**. **\"smooth wall\"**: no friction there, so the wall force is **horizontal**.",
+              "strategy": "Two weights (down), one normal at each surface perpendicular to it, and the friction parallel to the ground; the foot of the ladder tends to slide **away** from the wall, so friction acts **towards** the wall.",
+              "working": "::: {.diagram id=\"ch02-qt25-q2-ans\" width=\"38%\" caption=\"Free-body diagram of the ladder\"}\nANSWER-KEY DIAGRAM. Same ladder, wall and ground as ch02-qt25-q2. Navy arrows: weight of ladder W_L = 150 N from the ladder's midpoint downward; weight of person W_P = 700 N downward from the person's position (longer); wall normal force N_w horizontal, pointing LEFT (away from the wall), from the top of the ladder; floor normal force N_f vertical upward from the foot; friction f horizontal pointing RIGHT (towards the wall) from the foot. Arrow lengths: N_f longest (equal to the sum of the weights), f equal to N_w.\n:::\n\nTwo **weights downwards** (ladder's at its midpoint, the person's at the person) and the **normal contact forces** $N_\\mathrm{f}$ (up, from the ground) and $N_\\mathrm{w}$ (horizontal, from the wall), all correctly directed and labelled. [B1]\n\n**Friction $f$ at the foot**, horizontal and **towards the wall**, and **no friction at the wall**. [B1]",
+              "trap": "Drawing friction at the wall (the wall is smooth) or forgetting the person's weight. The wall force on a **smooth** wall is perpendicular to the wall.",
+              "takeaway": "Whenever a ladder meets a smooth wall, always draw a horizontal wall force, and a floor force with a vertical part and a horizontal friction."
+            },
+            {
+              "label": "(b)",
+              "marks": 1,
+              "prompt": "Explain why the ground must be rough for the ladder to stay in equilibrium.",
+              "finalAnswer": "The wall force is horizontal and must be balanced by friction at the ground",
+              "analysis": "**\"Explain why ... rough\"**: link friction to the **horizontal force balance**. The wall provides a horizontal force and nothing else is horizontal.",
+              "strategy": "Consider horizontal forces: only $N_\\mathrm{w}$ and $f$.",
+              "working": "The smooth wall exerts a **horizontal** force on the ladder; this can only be **balanced by friction** at the ground, so there must be a frictional force and the ground cannot be smooth. [B1]",
+              "trap": "Writing \"to stop the ladder slipping\" with no reference to the forces. The marking point is that friction balances the horizontal wall force.",
+              "takeaway": "Whenever you must explain the need for friction, always name the horizontal force it balances."
+            },
+            {
+              "label": "(c)",
+              "marks": 3,
+              "prompt": "Calculate the force exerted by the wall on the ladder.",
+              "finalAnswer": "$280\\ \\mathrm{N}$",
+              "analysis": "**\"force exerted by the wall\"**: moments about the **foot** remove both unknown forces at the ground. Each weight's perpendicular distance is its distance along the ladder times $\\cos65.0^\\circ$; the wall force acts at the top, at height $4.00\\sin65.0^\\circ$.",
+              "strategy": "Moments about the foot: the clockwise (weights) and anticlockwise (wall) moments balance. Perpendicular distances: ladder's weight $2.00\\cos65.0^\\circ$, person's weight $3.00\\cos65.0^\\circ$, wall force $4.00\\sin65.0^\\circ$.",
+              "working": "Distances from the foot: $d_\\mathrm{L} = 2.00\\cos65.0^\\circ$, $d_\\mathrm{P} = 3.00\\cos65.0^\\circ$, height of the top $= 4.00\\sin65.0^\\circ = 3.625$ m. [B1]\n\nMoments about the foot:\n\n$$N_\\mathrm{w}\\,(4.00\\sin65.0^\\circ) = 150\\,(2.00\\cos65.0^\\circ) + 700\\,(3.00\\cos65.0^\\circ)$$ [M1]\n\n$$N_\\mathrm{w} = \\frac{(300 + 2100)(0.4226)}{3.625} = 280\\ \\mathrm{N}$$ [A1]",
+              "trap": "Using $\\sin65.0^\\circ$ for the horizontal distances of the weights (the horizontal distance of a point at distance $s$ along the ladder is $s\\cos65.0^\\circ$), or leaving out the person.",
+              "takeaway": "Whenever a ladder problem asks for the wall force, always take moments about the foot and resolve every distance with the ladder's angle."
+            },
+            {
+              "label": "(d)",
+              "marks": 2,
+              "prompt": "Determine the normal contact force and the frictional force exerted by the ground on the ladder.",
+              "finalAnswer": "$N_\\mathrm{f} = 850\\ \\mathrm{N}$; $f = 280\\ \\mathrm{N}$",
+              "analysis": "**\"normal ... and frictional\"**: two forces from two force balances. **Vertical**: the ground force carries both weights. **Horizontal**: friction balances the wall force.",
+              "strategy": "Resolve vertically and horizontally for the whole ladder-plus-person system.",
+              "working": "Vertical: $N_\\mathrm{f} = 150 + 700 = 850\\ \\mathrm{N}$ [B1]\n\nHorizontal: $f = N_\\mathrm{w} = 280\\ \\mathrm{N}$ (about 280 N), directed towards the wall. [B1]",
+              "trap": "Giving the friction as a fraction of 850 N \"using $\\mu$\". No coefficient is needed; friction is found from the **horizontal force balance**.",
+              "takeaway": "Whenever the force balance gives friction, always equate it to the opposing horizontal force; never use a coefficient of friction."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "module4": {
+    "introNote": "Attempt this drill in one sitting, without notes, in about **25 minutes**. The questions are deliberately not labelled by type: deciding which idea applies is part of the test. Answers are in the Final Answers box at the end of this worksheet; full solutions are in the Worked Answer Key.",
+    "mcqs": [
+      {
+        "id": "M4.1",
+        "marks": 1,
+        "stem": "Two springs, of force constants $k$ and $3k$, are connected in series. What is the force constant of the combination?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "$4k$"
+          },
+          {
+            "letter": "B",
+            "text": "$\\dfrac{3k}{4}$"
+          },
+          {
+            "letter": "C",
+            "text": "$2k$"
+          },
+          {
+            "letter": "D",
+            "text": "$\\dfrac{4k}{3}$"
+          }
+        ],
+        "correct": "B",
+        "analysis": "**Idea tested:** springs in series (LO3). **\"in series\"**: the same force passes through both and the **extensions add**, so the combination is **softer** than either spring: its force constant must be **less than $k$**.",
+        "workingSummary": "**Answer: B.** $\\dfrac{1}{K} = \\dfrac{1}{k} + \\dfrac{1}{3k} = \\dfrac{4}{3k}$, so $K = \\dfrac{3k}{4}$. [B1]",
+        "distractors": [
+          {
+            "letter": "A",
+            "explanation": "$4k$ is the force constant for the springs in **parallel** ($k + 3k$)."
+          },
+          {
+            "letter": "C",
+            "explanation": "$2k$ is the **average** of $k$ and $3k$; force constants do not average."
+          },
+          {
+            "letter": "D",
+            "explanation": "$\\dfrac{4k}{3}$ is the **reciprocal** of the correct value, from forgetting to invert $\\dfrac{1}{K}$."
+          }
+        ],
+        "trap": "Adding $k + 3k$ because \"two springs give a stiffer system\". That is true only for **parallel** springs.",
+        "takeaway": "Whenever springs are in series, always add the reciprocals, and check the result is smaller than the smallest constant."
+      },
+      {
+        "id": "M4.2",
+        "marks": 1,
+        "stem": "A uniform beam of length 6.0 m and weight 80 N rests on two supports P and Q. P is 1.0 m from the left end and Q is at the right end. A load of 120 N hangs 2.0 m from the left end.\n\n::: {.diagram id=\"ch02-m4-beam\" width=\"52%\" caption=\"A loaded beam on two supports\"}\nWORKSHEET DIAGRAM. A horizontal beam as a thin rectangle 90 mm long (15 mm per metre), left end at x=0; support P as a triangle under the beam at 15 mm from the left end (1.0 m), labelled P; support Q as a triangle at the right end, labelled Q; a load drawn as a small box hanging from a thin line at 30 mm from the left end (2.0 m), labelled 120 N; a downward arrow at the beam midpoint labelled 80 N. Dimension lines: '1.0 m' from the left end to P and '2.0 m' from the left end to the load; '6.0 m' for the whole beam. No support-force arrows.\n:::\n\n\nWhat is the force exerted by support Q on the beam?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "80 N"
+          },
+          {
+            "letter": "B",
+            "text": "144 N"
+          },
+          {
+            "letter": "C",
+            "text": "56 N"
+          },
+          {
+            "letter": "D",
+            "text": "100 N"
+          }
+        ],
+        "correct": "C",
+        "analysis": "**Idea tested:** the principle of moments for a beam on two supports (LO7). **\"uniform\"**: the beam's weight acts at its **midpoint**, 3.0 m from the left end. **\"force exerted by support Q\"**: take moments about **P**, so the unknown force at P drops out.",
+        "workingSummary": "**Answer: C.** Take moments about P, so the unknown force at P drops out. The beam's weight acts at its midpoint, 3.0 m from the left end, which is 2.0 m to the right of P; the load is 1.0 m to the right of P; Q is 5.0 m to the right of P.\n\n$$Q \\times 5.0 = 80\\times2.0 + 120\\times1.0 = 280 \\quad\\Rightarrow\\quad Q = 56.0\\ \\mathrm{N}$$ [B1]\n\n(Check: $P = 200 - 56 = 144\\ \\mathrm{N}$, which also satisfies the moments about Q.)",
+        "distractors": [
+          {
+            "letter": "A",
+            "explanation": "80 N is the weight of the beam alone, ignoring the load."
+          },
+          {
+            "letter": "B",
+            "explanation": "144 N is the force at the **other** support, P."
+          },
+          {
+            "letter": "D",
+            "explanation": "100 N shares the total weight of 200 N **equally**, but the load is closer to P so P carries more."
+          }
+        ],
+        "trap": "Choosing the support force that \"looks right\" without taking moments, or using distances from the wrong end of the beam.",
+        "takeaway": "Whenever a beam rests on two supports, always take moments about the other support to find each support force, then check with the force balance."
+      },
+      {
+        "id": "M4.3",
+        "marks": 1,
+        "stem": "A body is in equilibrium under the action of three coplanar forces that are not parallel. Which statement must be correct?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "The lines of action of the three forces pass through one point."
+          },
+          {
+            "letter": "B",
+            "text": "The three forces have equal magnitudes."
+          },
+          {
+            "letter": "C",
+            "text": "Each force is perpendicular to the other two."
+          },
+          {
+            "letter": "D",
+            "text": "The magnitude of the largest force equals the sum of the magnitudes of the other two."
+          }
+        ],
+        "correct": "A",
+        "analysis": "**Idea tested:** three-force equilibrium (LO8, LO9). **\"must be correct\"**: the statement has to hold in **every** such case, not just in some examples.",
+        "workingSummary": "**Answer: A.** For zero resultant torque the three lines of action must be **concurrent** (otherwise two of the forces have a net moment about the point where the third meets them). [B1]",
+        "distractors": [
+          {
+            "letter": "B",
+            "explanation": "the forces form a closed triangle, which is any triangle (equal sides only in the special case of $60^\\circ$ angles)."
+          },
+          {
+            "letter": "C",
+            "explanation": "a closed triangle cannot have all three angles at $90^\\circ$, so the three forces cannot all be perpendicular to each other."
+          },
+          {
+            "letter": "D",
+            "explanation": "this holds only for **collinear** forces; for a triangle each side is **less** than the sum of the other two."
+          }
+        ],
+        "trap": "Choosing D by treating forces like numbers on a line; or B because \"balanced\" feels like \"equal\".",
+        "takeaway": "Whenever three non-parallel forces balance, always think \"closed triangle\" and \"lines of action meet at a point\"."
+      }
+    ],
+    "structured": {
+      "id": "M4.4",
+      "shortLabel": "M4.4",
+      "title": null,
+      "marks": 11,
+      "tier": null,
+      "stem": "A uniform rod of weight 12.0 N and length 0.90 m is hinged to a vertical wall at H. A load of weight 5.00 N hangs from the free end E. The rod is held horizontal by a spring fixed to the wall at a point above H and attached to E. The spring makes an angle of $50^\\circ$ with the rod and obeys Hooke's law with a force constant of $150\\ \\mathrm{N\\,m^{-1}}$.\n\n::: {.diagram id=\"ch02-m4-rod\" width=\"50%\" caption=\"A hinged rod held horizontal by a spring\"}\nWORKSHEET DIAGRAM. Vertical hatched wall on the left, about 55 mm tall; hinge H at its lower part (small circle, labelled H); rod horizontal, 72 mm long (80 mm per metre), thick navy, free end E labelled E; a spring (zigzag coil) from E up and to the left to a point on the wall (about 43 mm above H, since 0.90 tan 50 = 1.07 m), angle arc 50° at E between the rod and the spring; a thin line down from E to a small box labelled 5.00 N; a downward arrow at the rod's midpoint labelled 12.0 N. Dimension '0.90 m' along the rod. No other force arrows.\n:::",
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2,
+          "prompt": "State the type of force exerted on the rod by (i) the Earth and (ii) the spring.",
+          "finalAnswer": "(i) gravitational (weight); (ii) elastic (tension) force, a contact force",
+          "analysis": "**\"type of force\"**: name the **kind**, using the field or contact language of Section 2.1 and 2.2. The Earth acts at a distance; the spring touches the rod.",
+          "strategy": "A force at a distance by the Earth is gravitational; a force by a stretched spring is an elastic (tension) force, which is a contact force.",
+          "working": "(i) A **gravitational** force (the weight of the rod). [B1]\n\n(ii) An **elastic (tension) force**, a **contact** force, directed **along the spring**. [B1]",
+          "trap": "Naming the spring force \"normal contact\". The normal force is perpendicular to a surface; a spring's force acts **along** the spring.",
+          "takeaway": "Whenever you name a type of force, always say whether it is a field force or a contact force and what causes it."
+        },
+        {
+          "label": "(b)",
+          "marks": 3,
+          "prompt": "By taking moments about H, calculate the tension $T$ in the spring.",
+          "finalAnswer": "$14.4\\ \\mathrm{N}$",
+          "analysis": "**\"taking moments about H\"**: the hinge force has no moment. **\"uniform rod\"**: weight at 0.45 m. The spring is at $50^\\circ$ to the rod, so the perpendicular distance from H to its line is $0.90\\sin50^\\circ$.",
+          "strategy": "Clockwise (weights, at 0.45 m and 0.90 m) equals anticlockwise (spring, vertical component at 0.90 m).",
+          "working": "The rod's weight acts at its midpoint, 0.45 m from H; the load acts at E, 0.90 m from H. [B1]\n\n$$T\\,(0.90\\sin50^\\circ) = 12.0\\times0.45 + 5.00\\times0.90$$ [M1]\n\n$$T = \\frac{9.90}{0.90\\sin50^\\circ\\,} = 14.4\\ \\mathrm{N}$$ [A1]",
+          "trap": "Using $T\\cos50^\\circ$ as the turning component, or putting the rod's weight at E. The rod is **uniform**, so its weight acts at the midpoint.",
+          "takeaway": "Whenever you take moments about a hinge, always resolve the inclined force perpendicular to the rod and put a uniform rod's weight at its midpoint."
+        },
+        {
+          "label": "(c)",
+          "marks": 1,
+          "prompt": "Calculate the extension of the spring.",
+          "finalAnswer": "$0.0957\\ \\mathrm{m}$ ($9.57$ cm)",
+          "analysis": "**\"extension\"**: Hooke's law with the tension from (b).",
+          "strategy": "$x = T/k$ with $T$ unrounded.",
+          "working": "$$x = \\frac{T}{k} = \\frac{14.36}{150} = 0.0957\\ \\mathrm{m}$$ [A1]",
+          "trap": "Using the length of the spring instead of its extension, or the weight of the rod as the force.",
+          "takeaway": "Whenever a spring holds a body in equilibrium, always find its tension from the equilibrium first, then its extension from Hooke's law."
+        },
+        {
+          "label": "(d)",
+          "marks": 3,
+          "prompt": "Determine the magnitude and direction of the force exerted by the hinge on the rod.",
+          "finalAnswer": "$11.0\\ \\mathrm{N}$ at $33.0^\\circ$ above the horizontal, away from the wall",
+          "analysis": "**\"magnitude and direction\"**: both are required. Resolve into components: the spring pulls **towards the wall** and **upwards**; the hinge must supply the opposite horizontal force and the vertical shortfall.",
+          "strategy": "Horizontal: $R_x = T\\cos50^\\circ$ away from the wall. Vertical: $R_y = (12.0 + 5.00) - T\\sin50^\\circ$ upwards. Then Pythagoras and $\\tan^{-1}$.",
+          "working": "$R_x = T\\cos50^\\circ = 9.230\\ \\mathrm{N}$ (away from the wall), $\\quad R_y = 17.0 - T\\sin50^\\circ = 6.000\\ \\mathrm{N}$ (upwards) [M1]\n\n$$R = \\sqrt{9.230^{2} + 6.000^{2}} = 11.0\\ \\mathrm{N}$$ [A1]\n\n$$\\tan\\varphi = \\frac{6.000}{9.230} \\;\\Rightarrow\\; \\varphi = 33.0^\\circ \\text{ above the horizontal, pointing away from the wall.}$$ [A1]",
+          "trap": "Giving only the magnitude, or the direction as \"up\". An answer to \"magnitude **and direction**\" needs a number and an angle from a stated reference line.",
+          "takeaway": "Whenever a hinge force is asked, always resolve into horizontal and vertical components and give the magnitude and the angle from the horizontal."
+        },
+        {
+          "label": "(e)",
+          "marks": 2,
+          "prompt": "The weight of the rod and the weight of the load can be replaced by a single weight of 17.0 N acting at one point on the rod. Calculate the distance of this point from H.",
+          "finalAnswer": "$0.582\\ \\mathrm{m}$",
+          "analysis": "**\"a single weight ... one point\"**: this is the **centre of gravity of the rod and load together**. Take moments of the two weights about H.",
+          "strategy": "The single weight must have the **same moment about H** as the two separate weights: $17.0\\,\\bar{x} = 12.0(0.45) + 5.00(0.90)$.",
+          "working": "$$17.0\\,\\bar{x} = 12.0\\times0.45 + 5.00\\times0.90 = 9.90$$ [M1]\n\n$$\\bar{x} = \\frac{9.90}{17.0} = 0.582\\ \\mathrm{m}$$ from H. [A1]",
+          "trap": "Averaging the two distances (0.675 m). The point is closer to the heavier part, so the distances must be **weighted** by the weights.",
+          "takeaway": "Whenever two weights are replaced by one, always keep the total moment about a fixed point the same."
+        }
+      ]
+    }
+  }
+}
